@@ -1,0 +1,182 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lector con voz Privacy Policy</title><style>body{font:17px/1.6 system-ui,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem;color:#222}h1{line-height:1.2}table{border-collapse:collapse}td,th{border:1px solid #ccc;padding:.3rem .5rem;vertical-align:top}a{color:#0b57d0}@media(prefers-color-scheme:dark){body{background:#121212;color:#ddd}a{color:#8ab4f8}}</style></head><body><p id="borrador" style="background:#fff3cd;color:#5c4500;padding:.6rem;border-radius:6px"><strong>Draft.</strong> This text is pending review and may change before the app is published.</p><h1>Lector con voz Privacy Policy</h1>
+<p>Version 1 · Date: [RELLENAR on publication] · <a href="https://cotufapps.github.io/en/legal/lector/privacy/">https://cotufapps.github.io/en/legal/lector/privacy/</a></p>
+<p>This policy explains what data the Android app Lector con voz [RELLENAR: final store name, if it changes], by Cotufapps, processes. It also covers why, who we share it with, how long we keep it and what you can do.</p>
+<h2>1. In short</h2>
+<ul>
+<li><strong>Your books stay on your phone.</strong> So do their text, the audio the voice generates, your library and where you are in each book. We don't upload them to any server.</li>
+<li><strong>No accounts.</strong> We don't ask for your name, email or phone number.</li>
+<li><strong>We don't ask for access to your files.</strong> We only open the books you pick with Android's file picker.</li>
+<li>We use Google services to show ads in the free version (AdMob), to see how the app is used and when it crashes (Firebase), to charge for Pro (Google Play) and to receive the voice reports you choose to send us (Google Cloud Firestore).</li>
+<li><strong>We only measure how the app is used and when it crashes if you agree.</strong> You can change this at any time in Settings.</li>
+<li><strong>We only personalize ads if you agree</strong>, wherever you are. If you don't, you'll see limited ads.</li>
+<li><strong>We don't sell your data.</strong></li>
+</ul>
+<h2>2. Data controller</h2>
+<ul>
+<li>Data controller: [RELLENAR: name or company name]</li>
+<li>Tax ID (NIF): [RELLENAR]</li>
+<li>Address: [RELLENAR]</li>
+<li>Email for any privacy matter: [RELLENAR: email]</li>
+</ul>
+<h2>3. What stays on your phone</h2>
+<p>All of this is kept only in the app's private storage on your phone. None of it reaches us:</p>
+<ul>
+<li>The books you open (EPUB, PDF, MOBI and AZW3). The app keeps a copy and the extracted text so it can read them.</li>
+<li>The synthetic voice audio, generated on the phone while you listen.</li>
+<li>Your library, reading position and settings.</li>
+<li>The downloaded voice.</li>
+<li>The version of the voice terms of use you accepted and the date. It isn't sent anywhere and doesn't trigger any analytics event.</li>
+<li>Your choice about usage measurement and crash reports (§5.2).</li>
+</ul>
+<p>Usage and crash measurement (§5.2) <strong>never</strong> includes the title, author, file name, path or text of a book.</p>
+<p><strong>Android backup.</strong> Books, their text, the voice, reports waiting to be sent and your acceptance of the terms are excluded from the system backup. If backup is on, Android may save the rest of the app's settings to your Google Account. Google manages that backup for you and we can't access it. [VERIFICAR on the AAB: <code>dataExtractionRules</code>.]</p>
+<p><strong>To delete what the app keeps:</strong> delete a book from the library or the voice in Settings → Voice. To delete everything at once, uninstall the app: that removes everything in its private storage.</p>
+<h2>4. App permissions</h2>
+<p>The app doesn't show you any permission dialogs. It uses these permissions, which Android grants at install time:</p>
+<table>
+<thead>
+<tr>
+<th>Permission</th>
+<th>What for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Internet access and network state</td>
+<td>Downloading the voice, showing ads, the measurement in §5.2 if you agree to it, sending voice reports and warning you before downloading over mobile data</td>
+</tr>
+<tr>
+<td>Foreground service (playback)</td>
+<td>Reading aloud with the screen off, with its playback notification</td>
+</tr>
+<tr>
+<td>Keep the device awake</td>
+<td>Preparing audio with the screen off, a few seconds at a time. Google's services also use it to finish sending the measurement in §5.2, only if you agree to it</td>
+</tr>
+<tr>
+<td>Advertising ID</td>
+<td>Added by Google's ads and measurement SDKs. Only ads use it, and only if you give permission (§5.1). Measurement doesn't read it (§5.2)</td>
+</tr>
+<tr>
+<td>Google Play install referrer</td>
+<td>Used by Analytics, only if you agree to measurement, to know how the app was installed (§5.2)</td>
+</tr>
+<tr>
+<td>Google Play billing</td>
+<td>Buying Pro (§5.3)</td>
+</tr>
+</tbody>
+</table>
+<p>It doesn't use the storage, contacts, location, microphone, camera or installed-apps permissions. [VERIFICAR on the AAB: merged manifest.]</p>
+<h2>5. What data is processed, why, and on what legal basis</h2>
+<h3>5.1 Ads (Google AdMob), free version only</h3>
+<p>The free version shows a banner in the library and never shows ads while you listen. Pro has no ads, so we don't need the permission described in this section.</p>
+<ul>
+<li><strong>What Google collects through the ads SDK:</strong> IP address (which may be used to estimate your general location), interactions with ads and the app (such as launches and taps), diagnostic and performance data, the Android advertising ID and the app set ID (<a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google's disclosure for Play</a>). The advertising ID and other identifiers on your phone are only used if you give permission (see "Consent").</li>
+<li><strong>What for:</strong> showing and measuring ads, and preventing fraud.</li>
+<li><strong>Consent.</strong> The first time you open the free version, <strong>wherever you are</strong>, we show you a message from Google asking for your permission for two things: storing or reading information on your phone, and using your data to personalize ads. No ads load until you answer. If you don't give permission, you'll only see limited ads. These don't use your advertising ID or other identifiers on your phone. Google does still use your IP address to deliver the ad, and only stores on your phone what it needs to detect fraud. If you allow storing information but not personalization, ads aren't personalized. Your choice also applies when you travel to another country. You can change it at any time in <strong>Settings → Privacy options → Ad privacy</strong>.</li>
+<li><strong>Legal basis:</strong> your consent (GDPR art. 6(1)(a) and art. 22.2 of the Spanish LSSI) for personalization and storage on your phone. For limited ads, our legitimate interest in funding the free version (GDPR art. 6(1)(f)).</li>
+<li><strong>Google also uses this data for its own purposes</strong> and is responsible for that use. It explains how in "<a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use our services</a>".</li>
+<li>You can also reset or delete your advertising ID in Android settings (Settings → Privacy → Ads; on some phones, Google → Ads).</li>
+</ul>
+<h3>5.2 Usage and crash measurement (Google Analytics for Firebase and Firebase Crashlytics)</h3>
+<ul>
+<li><strong>Analytics</strong> tells us which features are used so we know what to improve. For example: that a book was imported and in what format, that listening started, that the voice download failed or that the Pro screen opened. Numbers are sent as ranges and book data is <strong>never</strong> included (§3). Google assigns each install an app instance ID, works out an approximate location and records how the app was installed (for example, from the Google Play listing). Analytics doesn't collect the advertising ID. For users in the EU, UK and Switzerland, Analytics doesn't store the IP address: it uses it to estimate the region and then discards it (<a href="https://support.google.com/analytics/answer/12017362">Google Analytics, EU privacy</a>).</li>
+<li><strong>Crashlytics</strong> sends us a report when the app closes because of a bug. It includes the error, phone model, Android and app version, and the Firebase installation ID. It doesn't include book data.</li>
+<li><strong>What for:</strong> seeing what gets used, finding and fixing bugs, and checking that the app works well.</li>
+</ul>
+<p><strong>Only if you agree.</strong> The first time you open the app, we ask whether you want to help us improve it with these measurements. We ask wherever you are, and even if you have Pro. Until you agree, Analytics and Crashlytics stay off and don't send anything. If you say no, the app works just the same. You can change your choice at any time in <strong>Settings → Privacy options</strong>, with one switch for usage measurement and another for crash reports. If you turn crash reports off, the change applies the next time you open the app.</p>
+<p>If the app crashes before you answer, the report stays on your phone. We only send it if you agree; if you don't, we delete it.</p>
+<p><strong>Legal basis:</strong> your consent (GDPR art. 6(1)(a) and art. 22.2 of the Spanish LSSI). You can withdraw it at any time. What was sent before remains lawful and is deleted within the periods in §7.</p>
+<h3>5.3 Buying Pro (Google Play)</h3>
+<ul>
+<li>Google Play handles the purchase. <strong>We don't see your payment details</strong> or your Google Account.</li>
+<li>Google Play confirms the purchase to us (the product, an order ID and its status) so we can turn on Pro and restore it if you reinstall.</li>
+<li><strong>Legal basis:</strong> the Pro purchase contract (GDPR art. 6(1)(b)).</li>
+<li>Payment, refunds and your account data are governed by Google Play's terms and privacy policy.</li>
+</ul>
+<h3>5.4 Voice download (Google Play)</h3>
+<p>The voice and the part of the app that plays it (about 158 MB in total) are downloaded from Google Play the first time you accept the voice. Google Play handles the download, like any app update; we don't use servers of our own. [Provisional figure, #133: it comes from the real <code>GestorModelos</code> total in the release candidate. If L38 doesn't make 1.0, revert to "The voice (about 144 MB) is downloaded…".] We only record, with no book data and <strong>if you've agreed to usage measurement (§5.2)</strong>, that the download started, finished or failed, and whether it used Wi-Fi or mobile data.</p>
+<h3>5.5 Voice reports ("Report a problem with the voice")</h3>
+<p>If you use "Report a problem with the voice", we send to Google Cloud Firestore (servers in the European Union):</p>
+<ul>
+<li>the type of problem and what you write (up to 500 characters);</li>
+<li>the app version, the voice and speed you were using, and the app language;</li>
+<li>the performance level the app measured on your phone;</li>
+<li>the date.</li>
+</ul>
+<p>Only if you turn on "Include the sentence" do we also send the sentence that was playing (up to 300 characters). We <strong>never</strong> send the title, author, file or the rest of the book. We don't add anything that identifies you.</p>
+<p>If you're offline, the report waits on your phone and is sent when you're back online.</p>
+<p>To prevent abuse, Firebase App Check uses Google Play Integrity to check that the report comes from our app installed from Google Play. It does this <strong>only</strong> when you send a report, never at any other time. App Check doesn't keep the material from that check (<a href="https://firebase.google.com/support/privacy">Firebase privacy</a>).</p>
+<p>We only use reports to improve the voice. We delete them once we've reviewed them and, in any case, within 90 days. Please don't include personal information in your report.</p>
+<p><strong>Legal basis:</strong> our legitimate interest in improving the voice, fixing its mistakes, handling reports of inappropriate content and preventing abusive submissions (GDPR art. 6(1)(f)). You decide whether to send a report, what you write and whether to include the sentence, which is off by default. <strong>We don't publish the sentence or use it for anything else.</strong> Because the report contains nothing that identifies you, we usually can't tell which one is yours. If you want us to delete it or you object to us keeping it, email us at [RELLENAR: email] with the text you sent and we'll delete it. You can also file a complaint with the Spanish Data Protection Agency (www.aepd.es).</p>
+<h2>6. Who processes the data and where</h2>
+<p><strong>Voice reports.</strong> Google acts as a processor on our behalf, under the Google Cloud Data Processing Addendum. We store reports in the European Union, but Google or its subprocessors may process them from other countries, for example for support, maintenance or security. The App Check verification may take place in any Google data center.</p>
+<p><strong>Analytics and Crashlytics.</strong> Google acts as a processor on our behalf: for Analytics, under the Google Ads Data Processing Terms, and for Crashlytics, under the Firebase Data Processing and Security Terms. We've turned off sharing Analytics data with Google for its own purposes. [VERIFICAR, owner: "Google products &amp; services" off in the Analytics console.]</p>
+<p><strong>Ads and Google Play.</strong> Google processes that data as a controller, under its own terms and privacy policy (§5.1, §5.3 and §5.4).</p>
+<p><strong>Transfers outside the European Economic Area.</strong> Google may process the data it handles on our behalf (voice reports, Analytics and Crashlytics) outside the European Economic Area. When it does, it relies on these safeguards:</p>
+<ul>
+<li><strong>To the United States:</strong> Google LLC is certified under the EU-U.S. Data Privacy Framework. The European Commission has decided that this framework provides an adequate level of protection (Commission Implementing Decision (EU) 2023/1795 of 10 July 2023). For UK and Swiss data, Google LLC is also certified under the UK Extension and the Swiss-U.S. Data Privacy Framework.</li>
+<li><strong>To other countries without an adequacy decision from the European Commission:</strong> the standard contractual clauses approved by the Commission, which are part of Google's terms.</li>
+</ul>
+<p>You can read these safeguards in the three sets of terms above: the Google Cloud Data Processing Addendum (<a href="https://cloud.google.com/terms/data-processing-addendum">https://cloud.google.com/terms/data-processing-addendum</a>), the Google Ads Data Processing Terms (<a href="https://business.safety.google/adsprocessorterms/">https://business.safety.google/adsprocessorterms/</a>) and the Firebase Data Processing and Security Terms (<a href="https://firebase.google.com/terms/data-processing-terms">https://firebase.google.com/terms/data-processing-terms</a>). You can also ask us for a copy at [RELLENAR: email].</p>
+<p>We don't share data with anyone else.</p>
+<h2>7. How long we keep data</h2>
+<table>
+<thead>
+<tr>
+<th>Data</th>
+<th>How long</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>What's on your phone (§3)</td>
+<td>Until you delete it or uninstall the app</td>
+</tr>
+<tr>
+<td>Voice reports</td>
+<td>Until we review them, and 90 days at most</td>
+</tr>
+<tr>
+<td>Analytics</td>
+<td>2 months for data linked to an identifier [RELLENAR if a different period is set in the console]. After that, only aggregated reports remain, which don't identify anyone</td>
+</tr>
+<tr>
+<td>Crashlytics</td>
+<td>90 days; then Google starts deleting it (<a href="https://firebase.google.com/support/privacy">Firebase privacy</a>)</td>
+</tr>
+<tr>
+<td>Ads</td>
+<td>As set out in Google's privacy policy</td>
+</tr>
+<tr>
+<td>Pro purchase</td>
+<td>As required by Google Play and the law, for example for refunds and tax obligations</td>
+</tr>
+</tbody>
+</table>
+<h2>8. How we protect data</h2>
+<ul>
+<li>Everything that leaves the phone is encrypted (HTTPS/TLS).</li>
+<li>We collect as little as possible. Voice reports carry no identifiers, and measurement never includes book data.</li>
+<li>The app can only <strong>create</strong> reports. It can't read, change or delete them, and nobody outside can look them up.</li>
+<li>Only the people who run the app can see reports, in the Firebase console, and they don't copy them anywhere else.</li>
+</ul>
+<h2>9. Your rights</h2>
+<p>You can request access, rectification, erasure, objection, restriction of processing and portability of your data (GDPR arts. 15 to 22). Email us at [RELLENAR: email].</p>
+<ul>
+<li><strong>We don't have accounts</strong> and we don't keep your name or email. We usually can't tell which data is yours. So for some rights we'll ask for something that helps us find it, such as the text of a report you sent (GDPR art. 11).</li>
+<li><strong>None of this is required.</strong> You don't have to give us any data to use the app. If you turn down measurement or personalized ads, or don't send reports, the app works just the same.</li>
+<li><strong>We don't make automated decisions</strong> about you or build profiles. Any profiling Google does for ads is explained in §5.1.</li>
+<li><strong>What you control on your phone:</strong> usage measurement, crash reports and ad privacy (Settings → Privacy options); your advertising ID (Android settings); and everything the app stores (by uninstalling it).</li>
+<li>Where the legal basis is your consent, you can withdraw it at any time. That doesn't affect what was done before.</li>
+<li>If you're not happy with our answer, you can complain to the Spanish Data Protection Agency (www.aepd.es) or to the authority in your country.</li>
+</ul>
+<h2>10. Children</h2>
+<p>The app isn't directed at children under 14 [RELLENAR: confirm against the target audience declared in Play Console]. In Spain, only people aged 14 or over can consent to the processing of their own data (art. 7.1 of the Spanish LOPDGDD). If you're a parent or guardian and think a child has sent us a report, email us and we'll delete it.</p>
+<h2>11. Changes to this policy</h2>
+<p>If we change this policy, we'll publish the new version here with its date and number. If the change is significant, for example new data or a new service, we'll also let you know in the app. If the change affects something you agreed to, we'll ask you again.</p>
+<h2>12. Contact</h2>
+<p>[RELLENAR: name or company name] · [RELLENAR: email] · [RELLENAR: address]</p>
+<p>App terms of use: <a href="https://cotufapps.github.io/en/legal/lector/terms/">https://cotufapps.github.io/en/legal/lector/terms/</a></p></body></html>
