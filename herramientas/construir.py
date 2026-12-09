@@ -21,6 +21,6 @@ for path,(f,lang) in pages.items():
     html=re.sub(r"(https://[^\s<)]+)",lambda m:m.group(1) if 'href' in m.string[max(0,m.start()-6):m.start()] else f'<a href="{m.group(1)}">{m.group(1)}</a>',html)
     d=os.path.join(out,path); os.makedirs(d,exist_ok=True)
     open(os.path.join(d,"index.html"),"w",encoding="utf-8").write(page(title,html,lang))
-idx='<h1>Cotufapps</h1><p>Apps Android que funcionan en tu teléfono, sin servidores.</p><h2>Lector con voz</h2><ul><li><a href="/legal/lector/privacidad/">Política de privacidad</a></li><li><a href="/legal/lector/condiciones/">Condiciones de uso</a></li><li><a href="/en/legal/lector/privacy/">Privacy policy (English)</a></li><li><a href="/en/legal/lector/terms/">Terms of use (English)</a></li></ul>'
+idx='<h1>Cotufapps</h1><p>Aplicaciones móviles que funcionan en tu teléfono, sin servidores.</p><h2>Lector con voz</h2><ul><li><a href="/legal/lector/privacidad/">Política de privacidad</a></li><li><a href="/legal/lector/condiciones/">Condiciones de uso</a></li><li><a href="/en/legal/lector/privacy/">Privacy policy (English)</a></li><li><a href="/en/legal/lector/terms/">Terms of use (English)</a></li></ul>'
 open(os.path.join(out,"index.html"),"w",encoding="utf-8").write(page("Cotufapps",idx,"es"))
 open(os.path.join(out,".nojekyll"),"w").close()
