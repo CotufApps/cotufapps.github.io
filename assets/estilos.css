@@ -143,6 +143,12 @@ a:hover { text-decoration-thickness: 2px; }
 .pie h2.separado { margin-top: 1rem; }
 .estado { border-left: 4px solid var(--acento); background: var(--contenedor); padding: 0.75rem 1rem; border-radius: 0 var(--radio-s) var(--radio-s) 0; }
 
+/* Botón de Google Play aún sin enlace (no es un enlace ni un botón: solo avisa) */
+.boton.pronto { background: var(--contenedor); color: var(--on-fondo-2); border-color: var(--contorno); cursor: default; }
+.boton.pronto:hover { filter: none; }
+.hueco-capturas { border: 2px dashed var(--contorno); border-radius: var(--radio); padding: 1.5rem; max-width: 42rem; color: var(--on-fondo-2); }
+.hueco-capturas p:last-child { margin-bottom: 0; }
+
 /* Maquetas de pantalla (dibujadas con HTML, no son capturas) */
 .maquetas { display: flex; flex-wrap: wrap; gap: 2rem; justify-content: center; margin-top: 1.5rem; }
 .maqueta { margin: 0; width: 14.5rem; max-width: 100%; }
