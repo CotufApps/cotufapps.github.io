@@ -27,29 +27,28 @@
     <nav class="nav" aria-label="Principal">
       <a href="/">Inicio</a>
       <a href="/lector/">Lector con voz</a>
+      <a href="/firmar-pdf/">Firmar PDF</a>
       <a href="/en/legal/lector/privacy/" hreflang="en" lang="en">English</a>
     </nav>
   </div>
 </header>
 <main id="contenido">
 <div class="wrap"><article class="legal"><h1>Política de privacidad de Lector con voz</h1>
-<p>Versión 1 · Fecha: [RELLENAR al publicar] · <a href="https://cotufapps.github.io/legal/lector/privacidad/">https://cotufapps.github.io/legal/lector/privacidad/</a></p>
+<p>Versión 1 · Fecha: 11 de diciembre de 2026 · <a href="https://cotufapps.github.io/legal/lector/privacidad/">https://cotufapps.github.io/legal/lector/privacidad/</a></p>
 <p>Esta política explica qué datos trata la app Lector con voz, de Cotufapps, para Android. En Google Play en inglés aparece como «Book Reader: Read Aloud» y, en los móviles en inglés, como «Book Reader» bajo el icono. También explica para qué los trata, con quién los comparte, cuánto tiempo los guarda y qué puedes hacer tú.</p>
 <h2>1. En pocas palabras</h2>
 <ul>
 <li><strong>Tus libros no salen de tu teléfono.</strong> Tampoco su texto, el audio que genera la voz, tu biblioteca ni el punto por el que vas leyendo. No los subimos a ningún servidor.</li>
 <li><strong>No hay cuentas.</strong> No te pedimos nombre, correo ni teléfono.</li>
 <li><strong>No pedimos permiso para ver tus archivos.</strong> Solo abrimos los libros que eliges tú con el selector de archivos de Android.</li>
-<li>Usamos servicios de Google para mostrar anuncios en la versión gratuita (AdMob), para saber cómo se usa la app y cuándo falla (Firebase), para cobrar Pro (Google Play) y para recibir los avisos sobre la voz que decidas enviarnos (Google Cloud Firestore).</li>
+<li>Usamos servicios de Google para mostrar anuncios en la versión gratuita (AdMob), para saber cómo se usa la app y cuándo falla, y para poder apagar algo de la app sin publicar una versión nueva (Firebase), para cobrar Pro (Google Play) y para recibir los avisos sobre la voz que decidas enviarnos (Google Cloud Firestore).</li>
 <li><strong>Solo medimos cómo se usa la app y cuándo falla si lo aceptas.</strong> Puedes cambiarlo cuando quieras en Ajustes.</li>
 <li><strong>Solo personalizamos los anuncios si lo aceptas</strong>, estés donde estés. Si no, verás anuncios limitados.</li>
 <li><strong>No vendemos tus datos.</strong></li>
 </ul>
 <h2>2. Quién es el responsable</h2>
 <ul>
-<li>Responsable del tratamiento: [RELLENAR: nombre o razón social]</li>
-<li>NIF: [RELLENAR]</li>
-<li>Dirección: [RELLENAR]</li>
+<li>Responsable del tratamiento: Cotufapps, el desarrollador que publica esta app en Google Play (sale en la ficha de la app).</li>
 <li>Correo para cualquier asunto de privacidad: cotufapps@gmail.com</li>
 </ul>
 <h2>3. Lo que se queda en tu teléfono</h2>
@@ -63,7 +62,7 @@
 <li>Tu elección sobre la medición de uso y los informes de fallos (§5.2).</li>
 </ul>
 <p>En la medición de uso y de fallos (§5.2) <strong>nunca</strong> se envían el título, el autor, el nombre del archivo, la ruta ni el texto del libro.</p>
-<p><strong>Copia de seguridad de Android.</strong> Los libros, su texto, la voz, los avisos pendientes de enviar y la aceptación de las condiciones están fuera de la copia de seguridad del sistema. Si la tienes activada, Android puede guardar el resto de ajustes de la app en tu cuenta de Google. Esa copia la gestiona Google para ti y nosotros no tenemos acceso. [VERIFICAR en el AAB: <code>dataExtractionRules</code>].</p>
+<p><strong>Copia de seguridad y cambio de teléfono.</strong> Nada de lo anterior va a la copia de seguridad de Android ni pasa a otro teléfono cuando cambias de teléfono.</p>
 <p><strong>Para borrar lo que guarda la app:</strong> borra un libro desde la biblioteca o la voz en Ajustes → Voz. Para borrarlo todo de una vez, desinstala la app: se borra todo lo que estaba en su espacio privado.</p>
 <h2>4. Permisos de la app</h2>
 <p>La app no te muestra ningún diálogo para pedirte permisos. Usa estos permisos, que Android concede al instalar:</p>
@@ -77,11 +76,15 @@
 <tbody>
 <tr>
 <td>Acceso a internet y estado de la red</td>
-<td>Descargar la voz, mostrar anuncios, la medición del §5.2 si la aceptas, enviar avisos sobre la voz y avisarte antes de descargar con datos móviles</td>
+<td>Descargar la voz, mostrar anuncios, descargar la configuración de la app (§5.6), la medición del §5.2 si la aceptas, enviar avisos sobre la voz y avisarte antes de descargar con datos móviles</td>
 </tr>
 <tr>
 <td>Servicio en primer plano (reproducción)</td>
 <td>Seguir leyendo con la pantalla apagada, con su notificación de reproducción</td>
+</tr>
+<tr>
+<td>Servicio en primer plano (sincronización de datos)</td>
+<td>Lo usa Google Play, en Android 14 o posterior, para terminar de instalar la voz que descargas (§5.4)</td>
 </tr>
 <tr>
 <td>Mantener el dispositivo activo</td>
@@ -101,7 +104,7 @@
 </tr>
 </tbody>
 </table></div>
-<p>No usa los permisos de almacenamiento, contactos, ubicación, micrófono, cámara ni el de la lista de apps instaladas. [VERIFICAR en el AAB: manifiesto fusionado.]</p>
+<p>No usa los permisos de almacenamiento, contactos, ubicación, micrófono, cámara ni el de la lista de apps instaladas.</p>
 <h2>5. Datos que se tratan, para qué y con qué base</h2>
 <h3>5.1 Anuncios (Google AdMob), solo en la versión gratuita</h3>
 <p>La versión gratuita muestra un banner en la biblioteca y ningún anuncio mientras escuchas. Con Pro no hay anuncios, así que no necesitamos el permiso de este apartado.</p>
@@ -115,7 +118,7 @@
 </ul>
 <h3>5.2 Medición de uso y de fallos (Google Analytics for Firebase y Firebase Crashlytics)</h3>
 <ul>
-<li><strong>Analytics</strong> nos dice qué funciones se usan para decidir qué mejorar. Por ejemplo: que se ha importado un libro y en qué formato, que se ha empezado a escuchar, que ha fallado la descarga de la voz o que se ha abierto la pantalla Pro. Las cifras se envían agrupadas en rangos y <strong>nunca</strong> se envían datos del libro (§3). Google asigna a cada instalación un identificador de instancia de la app, calcula una ubicación aproximada y anota por qué vía llegó la instalación (por ejemplo, la ficha de Google Play). Analytics no recoge el ID de publicidad. Para usuarios de la UE, el Reino Unido y Suiza, Analytics no guarda la dirección IP: la usa para estimar la zona y la descarta (<a href="https://support.google.com/analytics/answer/12017362">Google Analytics, privacidad en la UE</a>).</li>
+<li><strong>Analytics</strong> nos dice qué funciones se usan para decidir qué mejorar. Por ejemplo: que se ha importado un libro y en qué formato, que se ha empezado a escuchar, que ha fallado la descarga de la voz o que se ha abierto la pantalla Pro. Las cifras se envían agrupadas en rangos y <strong>nunca</strong> se envían datos del libro (§3). Google asigna a cada instalación un identificador de instancia de la app, calcula una ubicación aproximada y anota por qué vía llegó la instalación (por ejemplo, la ficha de Google Play). Analytics no recoge el ID de publicidad. Le indicamos a Analytics que no use estos datos para anuncios: no se enlaza con AdMob. Para usuarios de la UE, el Reino Unido y Suiza, Analytics no guarda la dirección IP: la usa para estimar la zona y la descarta (<a href="https://support.google.com/analytics/answer/12017362">Google Analytics, privacidad en la UE</a>).</li>
 <li><strong>Crashlytics</strong> nos envía un informe cuando la app se cierra por un fallo, con el error, el modelo de teléfono, la versión de Android y de la app, y el identificador de instalación de Firebase. No incluye datos del libro.</li>
 <li><strong>Para qué:</strong> saber qué se usa, encontrar y corregir fallos, y medir si la app va bien.</li>
 </ul>
@@ -130,7 +133,7 @@
 <li>El pago, los reembolsos y los datos de tu cuenta se rigen por las condiciones y la política de privacidad de Google Play.</li>
 </ul>
 <h3>5.4 Descarga de la voz (Google Play)</h3>
-<p>La voz y la parte de la app que la hace sonar (unos 158 MB en total) se descargan desde Google Play la primera vez que aceptas la voz. La descarga la hace Google Play, como cualquier actualización de una app; no usamos servidores propios. [Cifra provisional, #133: sale del total real de <code>GestorModelos</code> en la candidata. Si L38 no llega a la 1.0, vuelve a «La voz (unos 144 MB) se descarga…».] Nosotros solo registramos, sin datos del libro y <strong>si has aceptado la medición de uso (§5.2)</strong>, que la descarga ha empezado, ha terminado o ha fallado, y si se hizo por wifi o por datos móviles.</p>
+<p>La voz y la parte de la app que la hace sonar (unos 160 MB en total) se descargan desde Google Play la primera vez que aceptas la voz. La descarga la hace Google Play, como cualquier actualización de una app; no usamos servidores propios. Nosotros solo registramos, sin datos del libro y <strong>si has aceptado la medición de uso (§5.2)</strong>, que la descarga ha empezado, ha terminado o ha fallado, y si se hizo por wifi o por datos móviles.</p>
 <h3>5.5 Avisos sobre la voz</h3>
 <p>Si nos informas de un problema con la voz desde la app (en el reproductor o en Ajustes → Voz), enviamos a Google Cloud Firestore (servidores en la Unión Europea):</p>
 <ul>
@@ -144,11 +147,20 @@
 <p>Para impedir abusos, Firebase App Check comprueba con Google Play Integrity que el envío sale de nuestra app instalada desde Google Play. Lo hace <strong>solo</strong> cuando envías un aviso, nunca en otro momento. App Check no guarda el material de esa comprobación (<a href="https://firebase.google.com/support/privacy">privacidad de Firebase</a>).</p>
 <p>Usamos los avisos solo para mejorar la voz. Los borramos cuando los hemos revisado y, en cualquier caso, en un máximo de 90 días. Te recomendamos no escribir datos personales en el aviso.</p>
 <p><strong>Base jurídica:</strong> nuestro interés legítimo en mejorar la voz, corregir sus errores, atender los avisos de contenido inapropiado y evitar envíos abusivos (art. 6.1 f del RGPD). Tú decides si envías el aviso, qué escribes y si incluyes la frase, que está desactivada por defecto. <strong>La frase no la publicamos ni la usamos para nada más.</strong> Como el aviso no lleva nada que te identifique, normalmente no podremos saber cuál es el tuyo. Si quieres que lo borremos o te opones a que lo guardemos, escríbenos a cotufapps@gmail.com con el texto que enviaste y lo borraremos. También puedes reclamar ante la Agencia Española de Protección de Datos (www.aepd.es).</p>
+<h3>5.6 Configuración de la app (Firebase Remote Config)</h3>
+<p>Al abrir la app con conexión, la app pide a Firebase su configuración: unos pocos interruptores que nos permiten apagar algo sin publicar una versión nueva, por ejemplo el banner de anuncios si hay un problema con él. Lo que se descarga se aplica la siguiente vez que abres la app.</p>
+<ul>
+<li><strong>Qué se envía a Google:</strong> el identificador de instalación de Firebase (un número aleatorio de esta instalación que, según Google, no sirve para identificarte a ti ni a tu teléfono), el país y el idioma del teléfono, la zona horaria, la versión de Android, de la app y de la herramienta de Firebase, y el nombre de la app (<a href="https://firebase.google.com/docs/android/play-data-disclosure">información de Firebase</a>). Como en cualquier conexión a internet, la petición lleva la dirección IP del teléfono, y Firebase la usa para saber de qué país es la conexión (<a href="https://firebase.google.com/docs/remote-config/parameters/client">condiciones de Remote Config</a>).</li>
+<li><strong>Lo que no hace:</strong> no mide cómo usas la app, no envía eventos ni nada de tus libros, no te mete en grupos ni en pruebas y no se usa para anuncios. Todos recibimos la misma configuración. Como mucho, cambia según la versión de la app, el país o el idioma.</li>
+<li><strong>Cuándo:</strong> al abrir la app con conexión, como mucho una vez cada 12 horas. No depende de tu elección sobre la medición (§5.2): sin esto no podríamos apagar a tiempo algo que falla. Sin conexión, la app usa los valores que trae de serie.</li>
+<li><strong>Base jurídica:</strong> nuestro interés legítimo en que la app funcione bien y en poder corregir a tiempo un problema que afecte a todos (art. 6.1 f del RGPD). Para guardar y leer el identificador en tu teléfono no te pedimos permiso, porque solo sirve para que la app reciba su configuración: es estrictamente necesario para que funcione y no se usa para nada más (art. 22.2 de la LSSI).</li>
+<li><strong>Si no quieres que se envíe:</strong> puedes oponerte escribiéndonos (§9). Como el identificador es aleatorio y no está ligado a ti, normalmente no podremos saber cuál es el tuyo (art. 11 del RGPD). Lo que sí deja de enviarlo es desinstalar la app; después, Firebase lo borra solo (§7).</li>
+</ul>
 <h2>6. Quién trata los datos y dónde</h2>
 <p><strong>Avisos sobre la voz.</strong> Google actúa como encargado del tratamiento por cuenta nuestra, con el Anexo de Tratamiento de Datos de Google Cloud (Cloud Data Processing Addendum). Guardamos los avisos en la Unión Europea, pero Google o sus subencargados pueden tratarlos desde otros países, por ejemplo para dar soporte, mantenimiento o seguridad. La comprobación de App Check puede hacerse en cualquier centro de datos de Google.</p>
-<p><strong>Analytics y Crashlytics.</strong> Google actúa como encargado del tratamiento por cuenta nuestra: en Analytics, con las Condiciones de Tratamiento de Datos de Google Ads (Google Ads Data Processing Terms), y en Crashlytics, con las Condiciones de Tratamiento y Seguridad de Datos de Firebase (Firebase Data Processing and Security Terms). Hemos desactivado el uso compartido de los datos de Analytics con Google para sus propios fines. [VERIFICAR, persona: «Productos y servicios de Google» desactivado en la consola de Analytics.]</p>
+<p><strong>Analytics, Crashlytics y la configuración de la app.</strong> Google actúa como encargado del tratamiento por cuenta nuestra: en Analytics, con las Condiciones de Tratamiento de Datos de Google Ads (Google Ads Data Processing Terms), y en Crashlytics y Remote Config, con las Condiciones de Tratamiento y Seguridad de Datos de Firebase (Firebase Data Processing and Security Terms). Hemos desactivado el uso compartido de los datos de Analytics con Google para sus propios fines.</p>
 <p><strong>Anuncios y Google Play.</strong> Google trata esos datos como responsable, con sus propias condiciones y su política de privacidad (§5.1, §5.3 y §5.4).</p>
-<p><strong>Transferencias fuera del Espacio Económico Europeo.</strong> Google puede tratar fuera del Espacio Económico Europeo los datos que trata por cuenta nuestra (los avisos sobre la voz, Analytics y Crashlytics). Si lo hace, usa estas garantías:</p>
+<p><strong>Transferencias fuera del Espacio Económico Europeo.</strong> Google puede tratar fuera del Espacio Económico Europeo los datos que trata por cuenta nuestra (los avisos sobre la voz, Analytics, Crashlytics y la configuración de la app). Si lo hace, usa estas garantías:</p>
 <ul>
 <li><strong>Hacia Estados Unidos:</strong> Google LLC está certificada en el Marco de Privacidad de Datos UE-EE. UU. La Comisión Europea ha decidido que ese marco da un nivel de protección adecuado (Decisión de Ejecución (UE) 2023/1795, de 10 de julio de 2023). Para los datos del Reino Unido y de Suiza, Google LLC también está certificada en la extensión del Reino Unido y en el Marco de Privacidad de Datos Suiza-EE. UU.</li>
 <li><strong>Hacia otros países sin decisión de adecuación de la Comisión Europea:</strong> las cláusulas contractuales tipo aprobadas por la Comisión, que forman parte de las condiciones de Google.</li>
@@ -174,11 +186,15 @@
 </tr>
 <tr>
 <td>Analytics</td>
-<td>2 meses los datos ligados a un identificador [RELLENAR si la persona fija otro plazo en la consola]. Después solo quedan informes agregados, que no identifican a nadie</td>
+<td>2 meses los datos ligados a un identificador. Después solo quedan informes agregados, que no identifican a nadie</td>
 </tr>
 <tr>
 <td>Crashlytics</td>
 <td>90 días; después Google empieza a borrarlos (<a href="https://firebase.google.com/support/privacy">privacidad de Firebase</a>)</td>
+</tr>
+<tr>
+<td>Configuración de la app (§5.6)</td>
+<td>Firebase borra el identificador de instalación cuando la app lleva 270 días sin conectarse (hoy es su plazo: <a href="https://firebase.google.com/docs/projects/manage-installations">instalaciones de Firebase</a>). Si desinstalas la app o borras sus datos, deja de usarse y se borra en ese mismo plazo. No lo relacionamos con nada que te identifique</td>
 </tr>
 <tr>
 <td>Anuncios</td>
@@ -201,18 +217,18 @@
 <p>Puedes pedir acceso, rectificación, supresión, oposición, limitación del tratamiento y portabilidad de tus datos (arts. 15 a 22 del RGPD). Escríbenos a cotufapps@gmail.com.</p>
 <ul>
 <li><strong>No tenemos cuentas</strong> ni guardamos tu nombre o tu correo. Normalmente no podemos saber qué datos son tuyos. Por eso, para ciertos derechos, te pediremos algo que nos permita encontrarlos, como el texto de un aviso que enviaste (art. 11 del RGPD).</li>
-<li><strong>Nada de esto es obligatorio.</strong> No hace falta darnos ningún dato para usar la app. Si rechazas la medición o los anuncios personalizados, o no envías avisos, la app funciona igual.</li>
+<li><strong>Nada de esto es obligatorio.</strong> No hace falta darnos ningún dato tuyo para usar la app: solo se envía lo técnico del §5.6 y, en la versión gratuita, lo de los anuncios limitados del §5.1. Si rechazas la medición o los anuncios personalizados, o no envías avisos, la app funciona igual.</li>
 <li><strong>No tomamos decisiones automatizadas</strong> sobre ti ni hacemos perfiles. Los perfiles que pueda hacer Google con los anuncios se explican en el §5.1.</li>
 <li><strong>Desde el teléfono puedes controlar:</strong> la medición de uso, los informes de fallos y la privacidad de los anuncios (Ajustes → Opciones de privacidad); el ID de publicidad (ajustes de Android), y todo lo que guarda la app (desinstalándola).</li>
 <li>Cuando la base es tu consentimiento, puedes retirarlo en cualquier momento, sin que afecte a lo que se hizo antes.</li>
 <li>Si no estás de acuerdo con nuestra respuesta, puedes reclamar ante la Agencia Española de Protección de Datos (www.aepd.es) o ante la autoridad de tu país.</li>
 </ul>
 <h2>10. Menores</h2>
-<p>La app no está dirigida a menores de 14 años [RELLENAR: confirmar con el público objetivo que se declare en Play Console]. En España, solo a partir de 14 años se puede dar el consentimiento para el tratamiento de los propios datos (art. 7.1 de la LOPDGDD). Si eres padre, madre o tutor y crees que un menor nos ha enviado un aviso, escríbenos y lo borraremos.</p>
+<p>La app no está dirigida a menores de 14 años. En España, solo a partir de 14 años se puede dar el consentimiento para el tratamiento de los propios datos (art. 7.1 de la LOPDGDD). Si eres padre, madre o tutor y crees que un menor nos ha enviado un aviso, escríbenos y lo borraremos.</p>
 <h2>11. Cambios en esta política</h2>
 <p>Si cambiamos esta política, publicaremos la nueva versión aquí con su fecha y su número. Si el cambio es importante, por ejemplo un dato nuevo o un servicio nuevo, también te avisaremos en la app. Si el cambio afecta a algo que aceptaste, te volveremos a preguntar.</p>
 <h2>12. Contacto</h2>
-<p>[RELLENAR: nombre o razón social] · cotufapps@gmail.com · [RELLENAR: dirección]</p>
+<p>Cotufapps · cotufapps@gmail.com</p>
 <p>Condiciones de uso de la app: <a href="https://cotufapps.github.io/legal/lector/condiciones/">https://cotufapps.github.io/legal/lector/condiciones/</a></p></article></div>
 </main>
 <footer class="pie">
@@ -223,11 +239,19 @@
     </div>
     <div>
       <h2>Apps</h2>
-      <ul><li><a href="/lector/">Lector con voz</a></li></ul>
+      <ul>
+        <li><a href="/lector/">Lector con voz</a></li>
+        <li><a href="/firmar-pdf/">Firmar PDF</a></li>
+      </ul>
       <h2 class="separado">Legal de Lector con voz</h2>
       <ul>
         <li><a href="/legal/lector/privacidad/">Política de privacidad</a></li>
         <li><a href="/legal/lector/condiciones/">Condiciones de uso</a></li>
+      </ul>
+      <h2 class="separado">Legal de Firmar PDF</h2>
+      <ul>
+        <li>Política de privacidad: próximamente</li>
+        <li>Condiciones de uso: próximamente</li>
       </ul>
     </div>
     <div>
