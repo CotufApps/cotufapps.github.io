@@ -28,13 +28,14 @@
       <a href="/en/">Home</a>
       <a href="/en/lector/">Book Reader: Read Aloud</a>
       <a href="/en/firmar-pdf/">Sign PDF</a>
+      <a href="/en/grabadora/">Recorder</a>
       <a href="/legal/grabadora/privacidad/" hreflang="es" lang="es">Español</a>
     </nav>
   </div>
 </header>
 <main id="contenido">
 <div class="wrap"><article class="legal"><h1>Recorder privacy policy</h1>
-<p>Version 1 · Date: December 14, 2026 · <a href="https://cotufapps.github.io/en/legal/grabadora/privacy/">https://cotufapps.github.io/en/legal/grabadora/privacy/</a></p>
+<p>Version 2 · Date: December 17, 2026 · <a href="https://cotufapps.github.io/en/legal/grabadora/privacy/">https://cotufapps.github.io/en/legal/grabadora/privacy/</a></p>
 <p>This policy explains what data Recorder, the Cotufapps voice recorder with transcription for Android phones, processes. It also explains why, who it's shared with, how long it's kept and what you can do.</p>
 <h2>1. In short</h2>
 <ul>
@@ -43,6 +44,7 @@
 <li><strong>No accounts.</strong> We don't ask for your name, email or phone number.</li>
 <li><strong>The microphone is only used while you record.</strong> We ask for it the first time you tap "Record". While recording, your phone shows a notification. When you pause or stop, the app releases the microphone.</li>
 <li>We use Google services to download the transcription model (Google Play), show ads in the free version (AdMob), learn how the app is used and when it fails, and turn something in the app off without releasing a new version (Firebase), and charge for Pro (Google Play).</li>
+<li><strong>If you send us feedback from the app</strong>, we get it without anything that identifies you and without anything from your recordings (§5.6).</li>
 <li><strong>We only measure how the app is used and when it fails if you agree.</strong> You can change this at any time in Settings.</li>
 <li><strong>We only personalize ads if you agree</strong>, wherever you are. If you don't, you'll see limited ads.</li>
 <li><strong>We don't sell your data.</strong></li>
@@ -92,7 +94,7 @@
 </tr>
 <tr>
 <td>Internet access and network state</td>
-<td>Downloading the transcription model (§5.5), showing ads, buying Pro, downloading the app's configuration (§5.4), and the measurement in §5.2 if you agree to it. Recording and transcribing work offline</td>
+<td>Downloading the transcription model (§5.5), showing ads, buying Pro, downloading the app's configuration (§5.4), the measurement in §5.2 if you agree to it, and sending feedback (§5.6). Recording and transcribing work offline</td>
 </tr>
 <tr>
 <td>Advertising ID</td>
@@ -122,7 +124,7 @@
 </ul>
 <h3>5.2 Usage and crash measurement (Google Analytics for Firebase and Firebase Crashlytics)</h3>
 <ul>
-<li><strong>Analytics</strong> tells us which features are used so we know what to improve. It only records facts like these: that a recording was started or finished, how long it lasted as a range (under 1 minute, 1 to 5, 5 to 30, 30 to 60, over 60), how many seconds you waited for the text after stopping, that you searched (not what you searched for), that you shared the audio or the text (not what), and that Pro was opened, closed or bought. It <strong>never</strong> sends the audio, the text, titles, what you search for or where the files are. Google assigns each install an app instance ID, works out an approximate location and records how the app was installed (for example, from the Google Play listing). Analytics doesn't collect the advertising ID. We tell Analytics not to use this data for ads: it isn't linked to AdMob. For users in the EU, UK and Switzerland, Analytics doesn't store the IP address: it uses it to estimate the region and then discards it (<a href="https://support.google.com/analytics/answer/12017362">Google Analytics, EU privacy</a>).</li>
+<li><strong>Analytics</strong> tells us which features are used so we know what to improve. It only records facts like these: that a recording was started or finished, how long it lasted as a range (under 1 minute, 1 to 5, 5 to 30, 30 to 60, over 60), how many seconds you waited for the text after stopping, that you searched (not what you searched for), that you shared the audio or the text (not what), that Pro was opened, closed or bought, and that you sent feedback and its reason (never what you write). It <strong>never</strong> sends the audio, the text, titles, what you search for or where the files are. Google assigns each install an app instance ID, works out an approximate location and records how the app was installed (for example, from the Google Play listing). Analytics doesn't collect the advertising ID. We tell Analytics not to use this data for ads: it isn't linked to AdMob. For users in the EU, UK and Switzerland, Analytics doesn't store the IP address: it uses it to estimate the region and then discards it (<a href="https://support.google.com/analytics/answer/12017362">Google Analytics, EU privacy</a>).</li>
 <li><strong>Crashlytics</strong> sends us a report when the app closes because of a bug. It includes the error, phone model, Android and app version, and the Firebase installation ID. The app is built so that the report doesn't include anything from your recordings: no audio, text, titles or file paths.</li>
 <li><strong>What for:</strong> seeing what gets used, finding and fixing bugs, and checking that the app works well (for example, whether the text takes too long).</li>
 </ul>
@@ -147,15 +149,29 @@
 </ul>
 <h3>5.5 Downloading the transcription model (Google Play)</h3>
 <p>The model that turns speech into text is about 57 MB. So the app installs quickly, Google Play downloads it separately, right after installation, using the same system it uses to download apps. It's a download: it sends nothing of yours, and your audio never goes through it. If the model hasn't arrived yet, you can still record, and the text is made when it arrives. Google Play handles the download data under its terms and its <a href="https://policies.google.com/privacy">privacy policy</a>, just as when you install or update an app.</p>
+<h3>5.6 App feedback</h3>
+<p>If you send us feedback from the app, we send only this to Google Cloud Firestore (servers in the European Union):</p>
+<ul>
+<li>the reason you choose (something's broken, it's hard to use, something's missing, it's slow, or something else);</li>
+<li>what you write, if you write anything (up to 500 characters);</li>
+<li>the app version and the language you use it in;</li>
+<li>the date it arrives.</li>
+</ul>
+<p><strong>We don't add anything that identifies you</strong>: not your name or email, your phone model, installation, measurement or advertising identifiers, or anything from your recordings or their text. As with any internet connection, Google receives your phone's IP address to deliver it. We don't store it with the feedback. To prevent abuse, Firebase App Check uses Google Play Integrity to check that it comes from our app installed from Google Play. It does this <strong>only</strong> when you send feedback, never at any other time. App Check doesn't keep the material from that check (<a href="https://firebase.google.com/support/privacy">Firebase privacy</a>).</p>
+<p>If you're offline, your feedback waits on your phone and is sent when you're back online.</p>
+<p>We only use feedback to improve the app and fix bugs. We can't reply, because we don't know who sent it: if you'd like an answer, email us at cotufapps@gmail.com. <strong>Please don't include personal information, yours or anyone else's.</strong> If feedback contains any, we delete it as soon as we see it. Don't paste the text of a recording into your feedback: it may contain what other people said.</p>
+<p>We delete feedback within 90 days of receiving it. We may keep counts without the text (for example, how many people say the app is slow), which don't identify anyone.</p>
+<p><strong>Legal basis:</strong> our legitimate interest in improving the app and fixing its bugs (GDPR art. 6(1)(f)). You decide whether to send feedback and what to write. Because it contains nothing that identifies you, we usually can't tell which one is yours. If you want us to delete it or you object to us keeping it, email us at cotufapps@gmail.com with the text you sent and we'll delete it.</p>
 <h2>6. Who processes the data and where</h2>
+<p><strong>Feedback.</strong> Google acts as a processor on our behalf, under the Google Cloud Data Processing Addendum. We store feedback in the European Union, but Google or its subprocessors may process it from other countries, for example for support, maintenance or security. The App Check verification may take place in any Google data center.</p>
 <p><strong>Analytics, Crashlytics and app configuration.</strong> Google acts as our processor: for Analytics, under the Google Ads Data Processing Terms, and for Crashlytics and Remote Config, under the Firebase Data Processing and Security Terms. We've turned off sharing Analytics data with Google for its own purposes.</p>
 <p><strong>Ads and Google Play</strong> (buying Pro and downloading the model). Google processes that data as a controller, under its own terms and privacy policy (§5.1, §5.3 and §5.5).</p>
-<p><strong>Transfers outside the European Economic Area.</strong> Google may process the data it handles for us (Analytics, Crashlytics and app configuration) outside the European Economic Area. If it does, it uses these safeguards:</p>
+<p><strong>Transfers outside the European Economic Area.</strong> Google may process the data it handles for us (feedback, Analytics, Crashlytics and app configuration) outside the European Economic Area. If it does, it uses these safeguards:</p>
 <ul>
 <li><strong>To the United States:</strong> Google LLC is certified under the EU-U.S. Data Privacy Framework. The European Commission has decided that this framework provides an adequate level of protection (Implementing Decision (EU) 2023/1795 of 10 July 2023). For data from the UK and Switzerland, Google LLC is also certified under the UK Extension and the Swiss-U.S. Data Privacy Framework.</li>
 <li><strong>To other countries without an EU adequacy decision:</strong> the standard contractual clauses approved by the Commission, which are part of Google's terms.</li>
 </ul>
-<p>You can find these safeguards in the terms mentioned above: the Google Ads Data Processing Terms (<a href="https://business.safety.google/adsprocessorterms/">https://business.safety.google/adsprocessorterms/</a>) and the Firebase Data Processing and Security Terms (<a href="https://firebase.google.com/terms/data-processing-terms">https://firebase.google.com/terms/data-processing-terms</a>). You can also ask us for a copy at cotufapps@gmail.com.</p>
+<p>You can find these safeguards in the three sets of terms mentioned above: the Google Cloud Data Processing Addendum (<a href="https://cloud.google.com/terms/data-processing-addendum">https://cloud.google.com/terms/data-processing-addendum</a>), the Google Ads Data Processing Terms (<a href="https://business.safety.google/adsprocessorterms/">https://business.safety.google/adsprocessorterms/</a>) and the Firebase Data Processing and Security Terms (<a href="https://firebase.google.com/terms/data-processing-terms">https://firebase.google.com/terms/data-processing-terms</a>). You can also ask us for a copy at cotufapps@gmail.com.</p>
 <p><strong>When you share or export a recording or its text</strong>, you send it yourself to the app you choose (email, messaging, a cloud folder…). That app handles it under its own policy. We don't receive it.</p>
 <p>We don't share data with anyone else.</p>
 <h2>7. How long data is kept</h2>
@@ -170,6 +186,10 @@
 <tr>
 <td>What's on your phone (§3)</td>
 <td>Until you delete it or uninstall the app. Items prepared for sharing, until the next time you open the app</td>
+</tr>
+<tr>
+<td>Feedback (§5.6)</td>
+<td>90 days at most. Counts without the text, no set limit</td>
 </tr>
 <tr>
 <td>Analytics</td>
@@ -200,13 +220,14 @@
 <li>What you prepare for sharing is deleted as soon as it's no longer needed.</li>
 <li>Everything that leaves the phone for Google is encrypted (HTTPS/TLS).</li>
 <li>Measurement, crash reports and ads never include anything from your recordings.</li>
+<li>Feedback carries no identifiers. The app can only <strong>create</strong> it: it can't read, change or delete it, and only the people who run the app can see it, in the Firebase console.</li>
 </ul>
 <h2>9. Your rights</h2>
 <p>You can request access, rectification, erasure, objection, restriction of processing and portability of your data (GDPR arts. 15 to 22). Write to us at cotufapps@gmail.com.</p>
 <ul>
-<li><strong>We have no accounts</strong> and don't keep your name or email, and we never receive your recordings or their text. We usually can't tell which data is yours. So, for some rights, we'll ask you for something that helps us find it (GDPR art. 11).</li>
+<li><strong>We have no accounts</strong> and don't keep your name or email, and we never receive your recordings or their text. We usually can't tell which data is yours. So, for some rights, we'll ask you for something that helps us find it, such as the text of feedback you sent (GDPR art. 11).</li>
 <li><strong>If you appear in someone else's recording:</strong> that recording is on their phone, and we don't have it and can't see it. To ask for it to be deleted, you need to contact the person who recorded it.</li>
-<li><strong>None of this is required to record.</strong> Apart from the technical data in §5.4 and §5.5 and, in the free version, what limited ads need (§5.1), you don't have to give us any of your data. If you decline measurement or personalized ads, the app works just the same.</li>
+<li><strong>None of this is required to record.</strong> Apart from the technical data in §5.4 and §5.5 and, in the free version, what limited ads need (§5.1), you don't have to give us any of your data. If you decline measurement or personalized ads, or don't send feedback, the app works just the same.</li>
 <li><strong>We don't make automated decisions</strong> about you or build profiles. Any profiles Google may build for ads are explained in §5.1.</li>
 <li><strong>From your phone you can control:</strong> usage measurement, crash reports and ad privacy (Settings → Privacy); the advertising ID (Android settings); the microphone and notifications (Android settings → Apps → Recorder → Permissions); and everything the app keeps (by deleting recordings or uninstalling it).</li>
 <li>Where the legal basis is your consent, you can withdraw it at any time, without affecting what was done before.</li>
@@ -231,6 +252,7 @@
       <ul>
         <li><a href="/en/lector/">Book Reader: Read Aloud</a></li>
         <li><a href="/en/firmar-pdf/">Sign PDF</a></li>
+        <li><a href="/en/grabadora/">Recorder</a></li>
       </ul>
       <h2 class="separado">Book Reader: Read Aloud legal</h2>
       <ul>
@@ -239,8 +261,13 @@
       </ul>
       <h2 class="separado">Sign PDF legal</h2>
       <ul>
-        <li>Privacy policy: coming soon</li>
-        <li>Terms of use: coming soon</li>
+        <li><a href="/en/legal/firmar-pdf/privacy/">Privacy policy</a></li>
+        <li><a href="/en/legal/firmar-pdf/terms/">Terms of use</a></li>
+      </ul>
+      <h2 class="separado">Recorder legal</h2>
+      <ul>
+        <li><a href="/en/legal/grabadora/privacy/">Privacy policy</a></li>
+        <li><a href="/en/legal/grabadora/terms/">Terms of use</a></li>
       </ul>
     </div>
     <div>

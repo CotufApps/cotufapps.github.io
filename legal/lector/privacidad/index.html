@@ -28,20 +28,21 @@
       <a href="/">Inicio</a>
       <a href="/lector/">Lector con voz</a>
       <a href="/firmar-pdf/">Firmar PDF</a>
+      <a href="/grabadora/">Grabadora</a>
       <a href="/en/legal/lector/privacy/" hreflang="en" lang="en">English</a>
     </nav>
   </div>
 </header>
 <main id="contenido">
 <div class="wrap"><article class="legal"><h1>Política de privacidad de Lector con voz</h1>
-<p>Versión 1 · Fecha: 11 de diciembre de 2026 · <a href="https://cotufapps.github.io/legal/lector/privacidad/">https://cotufapps.github.io/legal/lector/privacidad/</a></p>
+<p>Versión 2 · Fecha: 17 de diciembre de 2026 · <a href="https://cotufapps.github.io/legal/lector/privacidad/">https://cotufapps.github.io/legal/lector/privacidad/</a></p>
 <p>Esta política explica qué datos trata la app Lector con voz, de Cotufapps, para Android. En Google Play en inglés aparece como «Book Reader: Read Aloud» y, en los móviles en inglés, como «Book Reader» bajo el icono. También explica para qué los trata, con quién los comparte, cuánto tiempo los guarda y qué puedes hacer tú.</p>
 <h2>1. En pocas palabras</h2>
 <ul>
 <li><strong>Tus libros no salen de tu teléfono.</strong> Tampoco su texto, el audio que genera la voz, tu biblioteca ni el punto por el que vas leyendo. No los subimos a ningún servidor.</li>
 <li><strong>No hay cuentas.</strong> No te pedimos nombre, correo ni teléfono.</li>
 <li><strong>No pedimos permiso para ver tus archivos.</strong> Solo abrimos los libros que eliges tú con el selector de archivos de Android.</li>
-<li>Usamos servicios de Google para mostrar anuncios en la versión gratuita (AdMob), para saber cómo se usa la app y cuándo falla, y para poder apagar algo de la app sin publicar una versión nueva (Firebase), para cobrar Pro (Google Play) y para recibir los avisos sobre la voz que decidas enviarnos (Google Cloud Firestore).</li>
+<li>Usamos servicios de Google para mostrar anuncios en la versión gratuita (AdMob), para saber cómo se usa la app y cuándo falla, y para poder apagar algo de la app sin publicar una versión nueva (Firebase), para cobrar Pro (Google Play) y para recibir los avisos sobre la voz y los comentarios que decidas enviarnos (Google Cloud Firestore).</li>
 <li><strong>Solo medimos cómo se usa la app y cuándo falla si lo aceptas.</strong> Puedes cambiarlo cuando quieras en Ajustes.</li>
 <li><strong>Solo personalizamos los anuncios si lo aceptas</strong>, estés donde estés. Si no, verás anuncios limitados.</li>
 <li><strong>No vendemos tus datos.</strong></li>
@@ -55,7 +56,7 @@
 <p>Todo esto se guarda solo en el espacio privado de la app, en tu teléfono, y nada de ello nos llega:</p>
 <ul>
 <li>Los libros que abres (EPUB, PDF, MOBI y AZW3). La app guarda una copia y el texto extraído para poder leerlos.</li>
-<li>El audio de la voz sintética, que se genera en el teléfono mientras escuchas.</li>
+<li>El audio de la voz sintética, que se genera en el teléfono mientras escuchas o por adelantado, cuando la app prepara tus libros. Tú eliges cuánto espacio puede ocupar en Ajustes → Voz.</li>
 <li>Tu biblioteca, la posición de lectura y los ajustes.</li>
 <li>La voz descargada.</li>
 <li>La versión de las condiciones de uso de la voz que aceptaste y la fecha. No se envía a ningún sitio y no genera ningún evento de medición.</li>
@@ -76,7 +77,7 @@
 <tbody>
 <tr>
 <td>Acceso a internet y estado de la red</td>
-<td>Descargar la voz, mostrar anuncios, descargar la configuración de la app (§5.6), la medición del §5.2 si la aceptas, enviar avisos sobre la voz y avisarte antes de descargar con datos móviles</td>
+<td>Descargar la voz, mostrar anuncios, descargar la configuración de la app (§5.6), la medición del §5.2 si la aceptas, enviar avisos sobre la voz y comentarios, y avisarte antes de descargar con datos móviles</td>
 </tr>
 <tr>
 <td>Servicio en primer plano (reproducción)</td>
@@ -88,7 +89,7 @@
 </tr>
 <tr>
 <td>Mantener el dispositivo activo</td>
-<td>Preparar el audio con la pantalla apagada, solo unos segundos cada vez. Los servicios de Google también lo usan para terminar de enviar la medición del §5.2, solo si la aceptas</td>
+<td>Preparar el audio con la pantalla apagada, mientras escuchas o cuando la app prepara tus libros por adelantado. Los servicios de Google también lo usan para terminar de enviar la medición del §5.2, solo si la aceptas</td>
 </tr>
 <tr>
 <td>ID de publicidad</td>
@@ -118,7 +119,7 @@
 </ul>
 <h3>5.2 Medición de uso y de fallos (Google Analytics for Firebase y Firebase Crashlytics)</h3>
 <ul>
-<li><strong>Analytics</strong> nos dice qué funciones se usan para decidir qué mejorar. Por ejemplo: que se ha importado un libro y en qué formato, que se ha empezado a escuchar, que ha fallado la descarga de la voz o que se ha abierto la pantalla Pro. Las cifras se envían agrupadas en rangos y <strong>nunca</strong> se envían datos del libro (§3). Google asigna a cada instalación un identificador de instancia de la app, calcula una ubicación aproximada y anota por qué vía llegó la instalación (por ejemplo, la ficha de Google Play). Analytics no recoge el ID de publicidad. Le indicamos a Analytics que no use estos datos para anuncios: no se enlaza con AdMob. Para usuarios de la UE, el Reino Unido y Suiza, Analytics no guarda la dirección IP: la usa para estimar la zona y la descarta (<a href="https://support.google.com/analytics/answer/12017362">Google Analytics, privacidad en la UE</a>).</li>
+<li><strong>Analytics</strong> nos dice qué funciones se usan para decidir qué mejorar. Por ejemplo: que se ha importado un libro y en qué formato, que se ha empezado a escuchar, que ha fallado la descarga de la voz o que se ha abierto la pantalla Pro. También registra que has enviado un comentario y su motivo, pero nunca lo que escribes. Las cifras se envían agrupadas en rangos y <strong>nunca</strong> se envían datos del libro (§3). Google asigna a cada instalación un identificador de instancia de la app, calcula una ubicación aproximada y anota por qué vía llegó la instalación (por ejemplo, la ficha de Google Play). Analytics no recoge el ID de publicidad. Le indicamos a Analytics que no use estos datos para anuncios: no se enlaza con AdMob. Para usuarios de la UE, el Reino Unido y Suiza, Analytics no guarda la dirección IP: la usa para estimar la zona y la descarta (<a href="https://support.google.com/analytics/answer/12017362">Google Analytics, privacidad en la UE</a>).</li>
 <li><strong>Crashlytics</strong> nos envía un informe cuando la app se cierra por un fallo, con el error, el modelo de teléfono, la versión de Android y de la app, y el identificador de instalación de Firebase. No incluye datos del libro.</li>
 <li><strong>Para qué:</strong> saber qué se usa, encontrar y corregir fallos, y medir si la app va bien.</li>
 </ul>
@@ -156,11 +157,24 @@
 <li><strong>Base jurídica:</strong> nuestro interés legítimo en que la app funcione bien y en poder corregir a tiempo un problema que afecte a todos (art. 6.1 f del RGPD). Para guardar y leer el identificador en tu teléfono no te pedimos permiso, porque solo sirve para que la app reciba su configuración: es estrictamente necesario para que funcione y no se usa para nada más (art. 22.2 de la LSSI).</li>
 <li><strong>Si no quieres que se envíe:</strong> puedes oponerte escribiéndonos (§9). Como el identificador es aleatorio y no está ligado a ti, normalmente no podremos saber cuál es el tuyo (art. 11 del RGPD). Lo que sí deja de enviarlo es desinstalar la app; después, Firebase lo borra solo (§7).</li>
 </ul>
+<h3>5.7 Comentarios sobre la app</h3>
+<p>Si nos mandas un comentario desde la app, enviamos a Google Cloud Firestore (servidores en la Unión Europea) solo esto:</p>
+<ul>
+<li>el motivo que eliges (algo falla, es difícil de usar, falta algo, va lento u otra cosa);</li>
+<li>lo que escribas, si escribes algo (hasta 500 caracteres);</li>
+<li>la versión de la app y el idioma en el que la usas;</li>
+<li>la fecha en que llega.</li>
+</ul>
+<p><strong>No le añadimos ningún dato que te identifique</strong>: ni tu nombre o tu correo, ni el modelo de teléfono, ni identificadores de la instalación, de la medición o de publicidad, ni nada de tus libros. Como en cualquier conexión a internet, Google recibe la dirección IP de tu teléfono para hacer llegar el envío. No la guardamos con el comentario. Para impedir abusos, Firebase App Check comprueba con Google Play Integrity que el envío sale de nuestra app, igual que con los avisos sobre la voz (§5.5).</p>
+<p>Si no tienes conexión, el comentario espera en tu teléfono y se envía cuando vuelva la conexión.</p>
+<p>Usamos los comentarios solo para mejorar la app y corregir sus fallos. No podemos contestarte, porque no sabemos quién los envía: si quieres respuesta, escríbenos a cotufapps@gmail.com. <strong>Te recomendamos no escribir datos personales, ni tuyos ni de otras personas.</strong> Si un comentario trae alguno, lo borramos en cuanto lo vemos.</p>
+<p>Los borramos en un máximo de 90 días desde que llegan. Podemos guardar recuentos sin el texto (por ejemplo, cuántos comentarios dicen que la app va lenta), que no identifican a nadie.</p>
+<p><strong>Base jurídica:</strong> nuestro interés legítimo en mejorar la app y corregir sus fallos (art. 6.1 f del RGPD). Tú decides si envías un comentario y qué escribes. Como el comentario no lleva nada que te identifique, normalmente no podremos saber cuál es el tuyo. Si quieres que lo borremos o te opones a que lo guardemos, escríbenos a cotufapps@gmail.com con el texto que enviaste y lo borraremos.</p>
 <h2>6. Quién trata los datos y dónde</h2>
-<p><strong>Avisos sobre la voz.</strong> Google actúa como encargado del tratamiento por cuenta nuestra, con el Anexo de Tratamiento de Datos de Google Cloud (Cloud Data Processing Addendum). Guardamos los avisos en la Unión Europea, pero Google o sus subencargados pueden tratarlos desde otros países, por ejemplo para dar soporte, mantenimiento o seguridad. La comprobación de App Check puede hacerse en cualquier centro de datos de Google.</p>
+<p><strong>Avisos sobre la voz y comentarios.</strong> Google actúa como encargado del tratamiento por cuenta nuestra, con el Anexo de Tratamiento de Datos de Google Cloud (Cloud Data Processing Addendum). Guardamos los avisos y los comentarios en la Unión Europea, pero Google o sus subencargados pueden tratarlos desde otros países, por ejemplo para dar soporte, mantenimiento o seguridad. La comprobación de App Check puede hacerse en cualquier centro de datos de Google.</p>
 <p><strong>Analytics, Crashlytics y la configuración de la app.</strong> Google actúa como encargado del tratamiento por cuenta nuestra: en Analytics, con las Condiciones de Tratamiento de Datos de Google Ads (Google Ads Data Processing Terms), y en Crashlytics y Remote Config, con las Condiciones de Tratamiento y Seguridad de Datos de Firebase (Firebase Data Processing and Security Terms). Hemos desactivado el uso compartido de los datos de Analytics con Google para sus propios fines.</p>
 <p><strong>Anuncios y Google Play.</strong> Google trata esos datos como responsable, con sus propias condiciones y su política de privacidad (§5.1, §5.3 y §5.4).</p>
-<p><strong>Transferencias fuera del Espacio Económico Europeo.</strong> Google puede tratar fuera del Espacio Económico Europeo los datos que trata por cuenta nuestra (los avisos sobre la voz, Analytics, Crashlytics y la configuración de la app). Si lo hace, usa estas garantías:</p>
+<p><strong>Transferencias fuera del Espacio Económico Europeo.</strong> Google puede tratar fuera del Espacio Económico Europeo los datos que trata por cuenta nuestra (los avisos sobre la voz, los comentarios, Analytics, Crashlytics y la configuración de la app). Si lo hace, usa estas garantías:</p>
 <ul>
 <li><strong>Hacia Estados Unidos:</strong> Google LLC está certificada en el Marco de Privacidad de Datos UE-EE. UU. La Comisión Europea ha decidido que ese marco da un nivel de protección adecuado (Decisión de Ejecución (UE) 2023/1795, de 10 de julio de 2023). Para los datos del Reino Unido y de Suiza, Google LLC también está certificada en la extensión del Reino Unido y en el Marco de Privacidad de Datos Suiza-EE. UU.</li>
 <li><strong>Hacia otros países sin decisión de adecuación de la Comisión Europea:</strong> las cláusulas contractuales tipo aprobadas por la Comisión, que forman parte de las condiciones de Google.</li>
@@ -183,6 +197,10 @@
 <tr>
 <td>Avisos sobre la voz</td>
 <td>Hasta que los revisamos y, como máximo, 90 días</td>
+</tr>
+<tr>
+<td>Comentarios (§5.7)</td>
+<td>Como máximo 90 días. Los recuentos sin texto, sin plazo</td>
 </tr>
 <tr>
 <td>Analytics</td>
@@ -209,22 +227,22 @@
 <h2>8. Cómo protegemos los datos</h2>
 <ul>
 <li>Todo lo que sale del teléfono va cifrado (HTTPS/TLS).</li>
-<li>Recogemos lo mínimo. Los avisos sobre la voz no llevan identificadores, y la medición nunca incluye datos del libro.</li>
-<li>La app solo puede <strong>crear</strong> avisos. No puede leerlos, cambiarlos ni borrarlos, y nadie de fuera puede consultarlos.</li>
-<li>Solo quienes gestionan la app pueden ver los avisos, en la consola de Firebase, y no los copian a ningún otro sitio.</li>
+<li>Recogemos lo mínimo. Los avisos sobre la voz y los comentarios no llevan identificadores, y la medición nunca incluye datos del libro.</li>
+<li>La app solo puede <strong>crear</strong> avisos y comentarios. No puede leerlos, cambiarlos ni borrarlos, y nadie de fuera puede consultarlos.</li>
+<li>Solo quienes gestionan la app pueden ver los avisos y los comentarios, en la consola de Firebase, y no los copian a ningún otro sitio.</li>
 </ul>
 <h2>9. Tus derechos</h2>
 <p>Puedes pedir acceso, rectificación, supresión, oposición, limitación del tratamiento y portabilidad de tus datos (arts. 15 a 22 del RGPD). Escríbenos a cotufapps@gmail.com.</p>
 <ul>
-<li><strong>No tenemos cuentas</strong> ni guardamos tu nombre o tu correo. Normalmente no podemos saber qué datos son tuyos. Por eso, para ciertos derechos, te pediremos algo que nos permita encontrarlos, como el texto de un aviso que enviaste (art. 11 del RGPD).</li>
-<li><strong>Nada de esto es obligatorio.</strong> No hace falta darnos ningún dato tuyo para usar la app: solo se envía lo técnico del §5.6 y, en la versión gratuita, lo de los anuncios limitados del §5.1. Si rechazas la medición o los anuncios personalizados, o no envías avisos, la app funciona igual.</li>
+<li><strong>No tenemos cuentas</strong> ni guardamos tu nombre o tu correo. Normalmente no podemos saber qué datos son tuyos. Por eso, para ciertos derechos, te pediremos algo que nos permita encontrarlos, como el texto de un aviso o de un comentario que enviaste (art. 11 del RGPD).</li>
+<li><strong>Nada de esto es obligatorio.</strong> No hace falta darnos ningún dato tuyo para usar la app: solo se envía lo técnico del §5.6 y, en la versión gratuita, lo de los anuncios limitados del §5.1. Si rechazas la medición o los anuncios personalizados, o no envías avisos ni comentarios, la app funciona igual.</li>
 <li><strong>No tomamos decisiones automatizadas</strong> sobre ti ni hacemos perfiles. Los perfiles que pueda hacer Google con los anuncios se explican en el §5.1.</li>
 <li><strong>Desde el teléfono puedes controlar:</strong> la medición de uso, los informes de fallos y la privacidad de los anuncios (Ajustes → Opciones de privacidad); el ID de publicidad (ajustes de Android), y todo lo que guarda la app (desinstalándola).</li>
 <li>Cuando la base es tu consentimiento, puedes retirarlo en cualquier momento, sin que afecte a lo que se hizo antes.</li>
 <li>Si no estás de acuerdo con nuestra respuesta, puedes reclamar ante la Agencia Española de Protección de Datos (www.aepd.es) o ante la autoridad de tu país.</li>
 </ul>
 <h2>10. Menores</h2>
-<p>La app no está dirigida a menores de 14 años. En España, solo a partir de 14 años se puede dar el consentimiento para el tratamiento de los propios datos (art. 7.1 de la LOPDGDD). Si eres padre, madre o tutor y crees que un menor nos ha enviado un aviso, escríbenos y lo borraremos.</p>
+<p>La app no está dirigida a menores de 14 años. En España, solo a partir de 14 años se puede dar el consentimiento para el tratamiento de los propios datos (art. 7.1 de la LOPDGDD). Si eres padre, madre o tutor y crees que un menor nos ha enviado un aviso o un comentario, escríbenos y lo borraremos.</p>
 <h2>11. Cambios en esta política</h2>
 <p>Si cambiamos esta política, publicaremos la nueva versión aquí con su fecha y su número. Si el cambio es importante, por ejemplo un dato nuevo o un servicio nuevo, también te avisaremos en la app. Si el cambio afecta a algo que aceptaste, te volveremos a preguntar.</p>
 <h2>12. Contacto</h2>
@@ -242,6 +260,7 @@
       <ul>
         <li><a href="/lector/">Lector con voz</a></li>
         <li><a href="/firmar-pdf/">Firmar PDF</a></li>
+        <li><a href="/grabadora/">Grabadora</a></li>
       </ul>
       <h2 class="separado">Legal de Lector con voz</h2>
       <ul>
@@ -250,8 +269,13 @@
       </ul>
       <h2 class="separado">Legal de Firmar PDF</h2>
       <ul>
-        <li>Política de privacidad: próximamente</li>
-        <li>Condiciones de uso: próximamente</li>
+        <li><a href="/legal/firmar-pdf/privacidad/">Política de privacidad</a></li>
+        <li><a href="/legal/firmar-pdf/condiciones/">Condiciones de uso</a></li>
+      </ul>
+      <h2 class="separado">Legal de Grabadora</h2>
+      <ul>
+        <li><a href="/legal/grabadora/privacidad/">Política de privacidad</a></li>
+        <li><a href="/legal/grabadora/condiciones/">Condiciones de uso</a></li>
       </ul>
     </div>
     <div>
