@@ -35,14 +35,14 @@
 </header>
 <main id="contenido">
 <div class="wrap"><article class="legal"><h1>Sign PDF Privacy Policy</h1>
-<p>Version 2 · Date: December 18, 2026 · <a href="https://cotufapps.github.io/en/legal/firmar-pdf/privacy/">https://cotufapps.github.io/en/legal/firmar-pdf/privacy/</a></p>
+<p>Version 3 · Date: December 24, 2026 · <a href="https://cotufapps.github.io/en/legal/firmar-pdf/privacy/">https://cotufapps.github.io/en/legal/firmar-pdf/privacy/</a></p>
 <p>This policy explains what data the Android app Sign PDF (called "Firmar PDF" in Spanish), by Cotufapps, processes. It also covers why, who we share it with, how long we keep it and what you can do.</p>
 <h2>1. In short</h2>
 <ul>
 <li><strong>Your documents stay on your phone.</strong> So do your signatures, the photos you make a signature from, the text you add and what the app reads on the page to find where the signature goes. We don't upload them to any server, and they're never included in usage measurement or crash reports.</li>
 <li><strong>No accounts.</strong> We don't ask for your name, email or phone number.</li>
 <li><strong>We don't ask for access to your files or photos.</strong> We only open the PDF or photo you pick with Android's picker, or the PDF you share with the app.</li>
-<li>We use Google services to show ads in the free version (AdMob), to see how the app is used and when it crashes, and to be able to turn something in the app off without releasing a new version (Firebase), to charge for Pro (Google Play) and to read the page on your phone (ML Kit). ML Kit sends Google technical metrics about how it's working, <strong>with nothing from your documents</strong> (§5.4).</li>
+<li>We use Google services to show ads in the free version (AdMob), to see how the app is used and when it crashes, and to be able to turn something in the app off without releasing a new version (Firebase), to charge for Pro (Google Play) and to read the page on your phone (ML Kit). If you agree to crash reports, ML Kit sends Google technical metrics about how it's working, <strong>with nothing from your documents</strong> (§5.4).</li>
 <li><strong>If you send us feedback from the app</strong>, we get it without anything that identifies you and without anything from your documents (§5.6).</li>
 <li><strong>We only measure how the app is used and when it crashes if you agree.</strong> You can change this at any time in Settings.</li>
 <li><strong>We only personalize ads if you agree</strong>, wherever you are. If you don't, you'll see limited ads.</li>
@@ -79,7 +79,7 @@
 <tbody>
 <tr>
 <td>Internet access and network state</td>
-<td>Showing ads, buying Pro, downloading the app's configuration (§5.5), the measurement in §5.2 if you agree to it, ML Kit metrics (§5.4) and sending feedback (§5.6). Signing works offline</td>
+<td>Showing ads, buying Pro, downloading the app's configuration (§5.5), the measurement in §5.2 if you agree to it, ML Kit metrics if you agree to crash reports (§5.4) and sending feedback (§5.6). Signing works offline</td>
 </tr>
 <tr>
 <td>Fingerprint or biometric unlock</td>
@@ -125,7 +125,7 @@
 <li><strong>Crashlytics</strong> sends us a report when the app closes because of a bug. It includes the error, phone model, Android and app version, and the Firebase installation ID. The app is built so that the report doesn't include the file name or location or anything from the document.</li>
 <li><strong>What for:</strong> seeing what gets used, finding and fixing bugs, and checking that the app works well.</li>
 </ul>
-<p><strong>Only if you agree.</strong> The first time you open the app, we ask whether you want to help us improve it with these measurements. We ask wherever you are, and even if you have Pro. Until you agree, Analytics and Crashlytics stay off and don't send anything. If you say no, the app works just the same. You can change your choice at any time in <strong>Settings → Privacy options</strong>, with one switch for usage measurement and another for crash reports. If you turn crash reports off, the change applies the next time you open the app.</p>
+<p><strong>Only if you agree.</strong> The first time you open the app, we ask whether you want to help us improve it with these measurements. We ask wherever you are, and even if you have Pro. Until you agree, Analytics and Crashlytics stay off and don't send anything. If you say no, the app works just the same. You can change your choice at any time in <strong>Settings → Privacy options</strong>, with one switch for usage measurement and another for crash reports. If you turn crash reports off, the change applies the next time you open the app. The crash reports switch also controls ML Kit metrics (§5.4).</p>
 <p>If the app crashes before you answer, the report stays on your phone. We only send it if you agree; if you don't, we delete it.</p>
 <p><strong>Legal basis:</strong> your consent (GDPR art. 6(1)(a) and art. 22.2 of the Spanish LSSI). You can withdraw it at any time. What was sent before remains lawful and is deleted within the periods in §7.</p>
 <h3>5.3 Buying Pro (Google Play)</h3>
@@ -138,10 +138,10 @@
 <h3>5.4 Reading the page on your phone (Google ML Kit)</h3>
 <p>To find where the signature goes, the app reads the text on the page with ML Kit, a Google tool that works <strong>inside your phone</strong>. The page image and the text it reads don't leave the phone: according to Google, ML Kit doesn't send them to its servers.</p>
 <ul>
-<li><strong>What ML Kit sends to Google:</strong> technical metrics about how it's working: the phone's model and Android version, the app's name and version, performance (for example, how long it takes), error codes and an identifier for this install, which Google says isn't meant to identify you or your phone (<a href="https://developers.google.com/ml-kit/android-data-disclosure">Google's information on ML Kit</a>). They're encrypted and Google doesn't pass them on to third parties. They <strong>never</strong> include the document, its text, your signatures or your photos.</li>
+<li><strong>What ML Kit sends to Google, only if you agree to crash reports:</strong> technical metrics about how it's working: the phone's model and Android version, the app's name and version, performance (for example, how long it takes), error codes and an identifier for this install, which Google says isn't meant to identify you or your phone (<a href="https://developers.google.com/ml-kit/android-data-disclosure">Google's information on ML Kit</a>). They're encrypted and Google doesn't pass them on to third parties. They <strong>never</strong> include the document, its text, your signatures or your photos.</li>
 <li><strong>What Google uses them for:</strong> measuring ML Kit's performance, fixing bugs, maintaining and improving it, and detecting abuse (<a href="https://developers.google.com/ml-kit/terms">ML Kit terms</a>). We don't receive these metrics.</li>
-<li><strong>When:</strong> when the app uses ML Kit and there's a connection. They don't depend on your choice in §5.2, and today we can't turn them off from the app. If a future version lets us, we'll say so here.</li>
-<li><strong>Legal basis:</strong> our legitimate interest in finding where to sign with a reliable tool that works on your phone, without uploading your documents (GDPR art. 6(1)(f)). You can object by writing to us (§9). Google is responsible for how it uses these metrics, under its terms and its <a href="https://policies.google.com/privacy">privacy policy</a>.</li>
+<li><strong>When:</strong> only if you agree to crash reports (§5.2), when the app uses ML Kit and there's a connection. If you don't agree, the app doesn't send these metrics and still looks for where to sign. If the app uses ML Kit before you answer, those metrics may stay on your phone; they're only sent if you agree. You can change this in <strong>Settings → Privacy options → Crash reports</strong>. If you turn them off, the change applies the next time you open the app. Test versions released before this policy send these metrics without waiting for your choice, as version 2 explains: update the app to stop this.</li>
+<li><strong>Legal basis:</strong> your consent (GDPR art. 6(1)(a) and art. 22.2 of the Spanish LSSI). You can withdraw it at any time. What was sent before remains lawful; Google keeps it and we can't delete it. Google is responsible for how it uses these metrics, under its terms and its <a href="https://policies.google.com/privacy">privacy policy</a>.</li>
 </ul>
 <h3>5.5 App configuration (Firebase Remote Config)</h3>
 <p>When you open the app with a connection, it asks Firebase for its configuration: a few switches that let us turn something off without releasing a new version, for example turning off the full-screen ad or making it appear less often if there's a problem with it. What's downloaded takes effect the next time you open the app.</p>
@@ -229,9 +229,9 @@
 <p>You can request access, rectification, erasure, objection, restriction of processing and portability of your data (GDPR arts. 15 to 22). Write to us at cotufapps@gmail.com.</p>
 <ul>
 <li><strong>We have no accounts</strong> and don't keep your name or email, and we never receive your documents or signatures. We usually can't tell which data is yours. So, for some rights, we'll ask you for something that helps us find it, such as the text of feedback you sent (GDPR art. 11).</li>
-<li><strong>None of this is required to sign.</strong> Apart from the technical data in §5.4 and §5.5 and, in the free version, what limited ads need (§5.1), you don't have to give us any of your data. If you decline measurement or personalized ads, or don't send feedback, the app works just the same.</li>
+<li><strong>None of this is required to sign.</strong> Apart from the technical data in §5.5 and, in the free version, what limited ads need (§5.1), you don't have to give us any of your data. If you decline measurement or personalized ads, or don't send feedback, the app works just the same.</li>
 <li><strong>We don't make automated decisions</strong> about you or build profiles. Any profiles Google may build for ads are explained in §5.1.</li>
-<li><strong>From your phone you can control:</strong> usage measurement, crash reports and ad privacy (Settings → Privacy options); the advertising ID (Android settings); and everything the app keeps (by deleting signatures, closing the document or uninstalling it).</li>
+<li><strong>From your phone you can control:</strong> usage measurement, crash reports (including ML Kit metrics) and ad privacy (Settings → Privacy options); the advertising ID (Android settings); and everything the app keeps (by deleting signatures, closing the document or uninstalling it).</li>
 <li>Where the legal basis is your consent, you can withdraw it at any time, without affecting what was done before.</li>
 <li>If you disagree with our answer, you can complain to the Spanish Data Protection Agency (www.aepd.es) or to the authority in your country.</li>
 </ul>
@@ -241,7 +241,9 @@
 <p>If we change this policy, we'll publish the new version here with its date and number. If the change is significant, such as new data or a new service, we'll also let you know in the app. If the change affects something you agreed to, we'll ask you again.</p>
 <h2>12. Contact</h2>
 <p>Cotufapps · cotufapps@gmail.com</p>
-<p>App terms of use: <a href="https://cotufapps.github.io/en/legal/firmar-pdf/terms/">https://cotufapps.github.io/en/legal/firmar-pdf/terms/</a></p></article></div>
+<p>App terms of use: <a href="https://cotufapps.github.io/en/legal/firmar-pdf/terms/">https://cotufapps.github.io/en/legal/firmar-pdf/terms/</a></p>
+<h2>Earlier versions</h2>
+<ul><li><a href="/en/legal/firmar-pdf/privacy/v2/">Version 2</a></li></ul></article></div>
 </main>
 <footer class="pie">
   <div class="wrap">
