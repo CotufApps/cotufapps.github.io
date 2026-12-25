@@ -1,11 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://cotufapps.github.io/</loc></url>
+  <url><loc>https://cotufapps.github.io/compresor/</loc></url>
   <url><loc>https://cotufapps.github.io/en/</loc></url>
+  <url><loc>https://cotufapps.github.io/en/compresor/</loc></url>
   <url><loc>https://cotufapps.github.io/en/firmar-pdf/</loc></url>
   <url><loc>https://cotufapps.github.io/en/grabadora/</loc></url>
   <url><loc>https://cotufapps.github.io/en/lector/</loc></url>
+  <url><loc>https://cotufapps.github.io/en/legal/compresor/privacy/</loc></url>
+  <url><loc>https://cotufapps.github.io/en/legal/compresor/terms/</loc></url>
+  <url><loc>https://cotufapps.github.io/en/legal/compresor/terms/v1/</loc></url>
   <url><loc>https://cotufapps.github.io/en/legal/firmar-pdf/privacy/</loc></url>
+  <url><loc>https://cotufapps.github.io/en/legal/firmar-pdf/privacy/v2/</loc></url>
   <url><loc>https://cotufapps.github.io/en/legal/firmar-pdf/terms/</loc></url>
   <url><loc>https://cotufapps.github.io/en/legal/firmar-pdf/terms/v1/</loc></url>
   <url><loc>https://cotufapps.github.io/en/legal/firmar-pdf/terms/v2/</loc></url>
@@ -16,13 +22,21 @@
   <url><loc>https://cotufapps.github.io/en/legal/lector/privacy/</loc></url>
   <url><loc>https://cotufapps.github.io/en/legal/lector/terms/</loc></url>
   <url><loc>https://cotufapps.github.io/en/legal/lector/terms/v1/</loc></url>
+  <url><loc>https://cotufapps.github.io/en/legal/musica/privacy/</loc></url>
+  <url><loc>https://cotufapps.github.io/en/legal/musica/terms/</loc></url>
+  <url><loc>https://cotufapps.github.io/en/legal/musica/terms/v1/</loc></url>
+  <url><loc>https://cotufapps.github.io/en/musica/</loc></url>
   <url><loc>https://cotufapps.github.io/firmar-pdf/</loc></url>
   <url><loc>https://cotufapps.github.io/grabadora/</loc></url>
   <url><loc>https://cotufapps.github.io/lector/</loc></url>
+  <url><loc>https://cotufapps.github.io/legal/compresor/condiciones/</loc></url>
+  <url><loc>https://cotufapps.github.io/legal/compresor/condiciones/v1/</loc></url>
+  <url><loc>https://cotufapps.github.io/legal/compresor/privacidad/</loc></url>
   <url><loc>https://cotufapps.github.io/legal/firmar-pdf/condiciones/</loc></url>
   <url><loc>https://cotufapps.github.io/legal/firmar-pdf/condiciones/v1/</loc></url>
   <url><loc>https://cotufapps.github.io/legal/firmar-pdf/condiciones/v2/</loc></url>
   <url><loc>https://cotufapps.github.io/legal/firmar-pdf/privacidad/</loc></url>
+  <url><loc>https://cotufapps.github.io/legal/firmar-pdf/privacidad/v2/</loc></url>
   <url><loc>https://cotufapps.github.io/legal/grabadora/condiciones/</loc></url>
   <url><loc>https://cotufapps.github.io/legal/grabadora/condiciones/v1/</loc></url>
   <url><loc>https://cotufapps.github.io/legal/grabadora/condiciones/v2/</loc></url>
@@ -30,4 +44,8 @@
   <url><loc>https://cotufapps.github.io/legal/lector/condiciones/</loc></url>
   <url><loc>https://cotufapps.github.io/legal/lector/condiciones/v1/</loc></url>
   <url><loc>https://cotufapps.github.io/legal/lector/privacidad/</loc></url>
+  <url><loc>https://cotufapps.github.io/legal/musica/condiciones/</loc></url>
+  <url><loc>https://cotufapps.github.io/legal/musica/condiciones/v1/</loc></url>
+  <url><loc>https://cotufapps.github.io/legal/musica/privacidad/</loc></url>
+  <url><loc>https://cotufapps.github.io/musica/</loc></url>
 </urlset>
