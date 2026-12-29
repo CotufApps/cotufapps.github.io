@@ -116,6 +116,9 @@ a:hover { text-decoration-thickness: 2px; }
 .seccion { padding-block: 2.5rem; }
 .seccion + .seccion { border-top: 1px solid var(--divisor); }
 .rejilla { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); margin-top: 1.5rem; }
+/* Lista de apps: una columna en el móvil y dos desde tableta; con más, el texto queda demasiado estrecho junto al icono */
+.rejilla.apps { grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 48rem) { .rejilla.apps { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .tarjeta { background: var(--contenedor); border: 1px solid var(--divisor); border-radius: var(--radio); padding: 1.25rem; }
 .tarjeta h3 { margin-bottom: 0.5rem; }
 .tarjeta p:last-child { margin-bottom: 0; }
