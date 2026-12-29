@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="108" height="108">
+<defs><clipPath id="c"><rect width="108" height="108" rx="26"/></clipPath></defs>
+<g clip-path="url(#c)">
+<path d="M0,0h108v108h-108z" fill="#4A4E69"/>
+<path id="hoja-arriba" d="M54,32 L75.500,42.750 L54,53.500 L32.500,42.750 Z" fill="#FFF8EC" stroke="#FFF8EC" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="acento" d="M32.500,54 L54,64.750 L75.500,54" fill="none" stroke="#F7B801" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="hoja-abajo" d="M32.500,65.250 L54,76 L75.500,65.250" fill="none" stroke="#FFF8EC" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>
