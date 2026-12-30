@@ -2,8 +2,10 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://cotufapps.github.io/</loc></url>
   <url><loc>https://cotufapps.github.io/compresor/</loc></url>
+  <url><loc>https://cotufapps.github.io/curriculum/</loc></url>
   <url><loc>https://cotufapps.github.io/en/</loc></url>
   <url><loc>https://cotufapps.github.io/en/compresor/</loc></url>
+  <url><loc>https://cotufapps.github.io/en/curriculum/</loc></url>
   <url><loc>https://cotufapps.github.io/en/ensayo/</loc></url>
   <url><loc>https://cotufapps.github.io/en/escaner/</loc></url>
   <url><loc>https://cotufapps.github.io/en/firmar-pdf/</loc></url>
@@ -14,6 +16,9 @@
   <url><loc>https://cotufapps.github.io/en/legal/compresor/privacy/</loc></url>
   <url><loc>https://cotufapps.github.io/en/legal/compresor/terms/</loc></url>
   <url><loc>https://cotufapps.github.io/en/legal/compresor/terms/v1/</loc></url>
+  <url><loc>https://cotufapps.github.io/en/legal/curriculum/privacy/</loc></url>
+  <url><loc>https://cotufapps.github.io/en/legal/curriculum/terms/</loc></url>
+  <url><loc>https://cotufapps.github.io/en/legal/curriculum/terms/v1/</loc></url>
   <url><loc>https://cotufapps.github.io/en/legal/ensayo/privacy/</loc></url>
   <url><loc>https://cotufapps.github.io/en/legal/ensayo/terms/</loc></url>
   <url><loc>https://cotufapps.github.io/en/legal/ensayo/terms/v1/</loc></url>
@@ -63,6 +68,9 @@
   <url><loc>https://cotufapps.github.io/legal/compresor/condiciones/</loc></url>
   <url><loc>https://cotufapps.github.io/legal/compresor/condiciones/v1/</loc></url>
   <url><loc>https://cotufapps.github.io/legal/compresor/privacidad/</loc></url>
+  <url><loc>https://cotufapps.github.io/legal/curriculum/condiciones/</loc></url>
+  <url><loc>https://cotufapps.github.io/legal/curriculum/condiciones/v1/</loc></url>
+  <url><loc>https://cotufapps.github.io/legal/curriculum/privacidad/</loc></url>
   <url><loc>https://cotufapps.github.io/legal/ensayo/condiciones/</loc></url>
   <url><loc>https://cotufapps.github.io/legal/ensayo/condiciones/v1/</loc></url>
   <url><loc>https://cotufapps.github.io/legal/ensayo/privacidad/</loc></url>
