@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="108" height="108">
+<defs><clipPath id="c"><rect width="108" height="108" rx="26"/></clipPath></defs>
+<g clip-path="url(#c)">
+<path d="M0,0h108v108h-108z" fill="#8C0050"/>
+<path id="sello-camara" d="M54,26 A8,8 0 0,1 60.500,38.700 C59,40.800 59.200,42.500 60.500,44 H72 A6,6 0 0,1 78,50 V61 A6,6 0 0,1 72,67 H36 A6,6 0 0,1 30,61 V50 A6,6 0 0,1 36,44 H47.500 C48.800,42.500 49,40.800 47.500,38.700 A8,8 0 0,1 54,26 Z M45.750,55.500 A8.250,8.250 0 1,0 62.250,55.500 A8.250,8.250 0 1,0 45.750,55.500 Z" fill="#FFF8EC" fill-rule="evenodd"/>
+<path id="huella" d="M41.500,75 H66.500" fill="none" stroke="#FFF8EC" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="acento" d="M49.75,55.5 A4.25,4.25 0 1,1 58.25,55.5 A4.25,4.25 0 1,1 49.75,55.5 Z" fill="#F7B801"/>
+</g>
+</svg>
