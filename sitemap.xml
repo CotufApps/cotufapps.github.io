@@ -49,6 +49,9 @@
   <url><loc>https://cotufapps.github.io/en/legal/musica/privacy/</loc></url>
   <url><loc>https://cotufapps.github.io/en/legal/musica/terms/</loc></url>
   <url><loc>https://cotufapps.github.io/en/legal/musica/terms/v1/</loc></url>
+  <url><loc>https://cotufapps.github.io/en/legal/piano/privacy/</loc></url>
+  <url><loc>https://cotufapps.github.io/en/legal/piano/terms/</loc></url>
+  <url><loc>https://cotufapps.github.io/en/legal/piano/terms/v1/</loc></url>
   <url><loc>https://cotufapps.github.io/en/legal/pico-de-oro/privacy/</loc></url>
   <url><loc>https://cotufapps.github.io/en/legal/pico-de-oro/terms/</loc></url>
   <url><loc>https://cotufapps.github.io/en/legal/pico-de-oro/terms/v1/</loc></url>
@@ -59,6 +62,7 @@
   <url><loc>https://cotufapps.github.io/en/legal/teleprompter/terms/</loc></url>
   <url><loc>https://cotufapps.github.io/en/legal/teleprompter/terms/v1/</loc></url>
   <url><loc>https://cotufapps.github.io/en/musica/</loc></url>
+  <url><loc>https://cotufapps.github.io/en/piano/</loc></url>
   <url><loc>https://cotufapps.github.io/en/pico-de-oro/</loc></url>
   <url><loc>https://cotufapps.github.io/en/reproductor/</loc></url>
   <url><loc>https://cotufapps.github.io/en/teleprompter/</loc></url>
@@ -105,6 +109,9 @@
   <url><loc>https://cotufapps.github.io/legal/musica/condiciones/</loc></url>
   <url><loc>https://cotufapps.github.io/legal/musica/condiciones/v1/</loc></url>
   <url><loc>https://cotufapps.github.io/legal/musica/privacidad/</loc></url>
+  <url><loc>https://cotufapps.github.io/legal/piano/condiciones/</loc></url>
+  <url><loc>https://cotufapps.github.io/legal/piano/condiciones/v1/</loc></url>
+  <url><loc>https://cotufapps.github.io/legal/piano/privacidad/</loc></url>
   <url><loc>https://cotufapps.github.io/legal/pico-de-oro/condiciones/</loc></url>
   <url><loc>https://cotufapps.github.io/legal/pico-de-oro/condiciones/v1/</loc></url>
   <url><loc>https://cotufapps.github.io/legal/pico-de-oro/privacidad/</loc></url>
@@ -115,6 +122,7 @@
   <url><loc>https://cotufapps.github.io/legal/teleprompter/condiciones/v1/</loc></url>
   <url><loc>https://cotufapps.github.io/legal/teleprompter/privacidad/</loc></url>
   <url><loc>https://cotufapps.github.io/musica/</loc></url>
+  <url><loc>https://cotufapps.github.io/piano/</loc></url>
   <url><loc>https://cotufapps.github.io/pico-de-oro/</loc></url>
   <url><loc>https://cotufapps.github.io/reproductor/</loc></url>
   <url><loc>https://cotufapps.github.io/teleprompter/</loc></url>
