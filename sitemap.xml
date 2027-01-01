@@ -63,6 +63,9 @@
   <url><loc>https://cotufapps.github.io/en/legal/reproductor/privacy/</loc></url>
   <url><loc>https://cotufapps.github.io/en/legal/reproductor/terms/</loc></url>
   <url><loc>https://cotufapps.github.io/en/legal/reproductor/terms/v1/</loc></url>
+  <url><loc>https://cotufapps.github.io/en/legal/stop-motion/privacy/</loc></url>
+  <url><loc>https://cotufapps.github.io/en/legal/stop-motion/terms/</loc></url>
+  <url><loc>https://cotufapps.github.io/en/legal/stop-motion/terms/v1/</loc></url>
   <url><loc>https://cotufapps.github.io/en/legal/teleprompter/privacy/</loc></url>
   <url><loc>https://cotufapps.github.io/en/legal/teleprompter/terms/</loc></url>
   <url><loc>https://cotufapps.github.io/en/legal/teleprompter/terms/v1/</loc></url>
@@ -70,6 +73,7 @@
   <url><loc>https://cotufapps.github.io/en/piano/</loc></url>
   <url><loc>https://cotufapps.github.io/en/pico-de-oro/</loc></url>
   <url><loc>https://cotufapps.github.io/en/reproductor/</loc></url>
+  <url><loc>https://cotufapps.github.io/en/stop-motion/</loc></url>
   <url><loc>https://cotufapps.github.io/en/teleprompter/</loc></url>
   <url><loc>https://cotufapps.github.io/ensayo/</loc></url>
   <url><loc>https://cotufapps.github.io/escaner/</loc></url>
@@ -126,6 +130,9 @@
   <url><loc>https://cotufapps.github.io/legal/reproductor/condiciones/</loc></url>
   <url><loc>https://cotufapps.github.io/legal/reproductor/condiciones/v1/</loc></url>
   <url><loc>https://cotufapps.github.io/legal/reproductor/privacidad/</loc></url>
+  <url><loc>https://cotufapps.github.io/legal/stop-motion/condiciones/</loc></url>
+  <url><loc>https://cotufapps.github.io/legal/stop-motion/condiciones/v1/</loc></url>
+  <url><loc>https://cotufapps.github.io/legal/stop-motion/privacidad/</loc></url>
   <url><loc>https://cotufapps.github.io/legal/teleprompter/condiciones/</loc></url>
   <url><loc>https://cotufapps.github.io/legal/teleprompter/condiciones/v1/</loc></url>
   <url><loc>https://cotufapps.github.io/legal/teleprompter/privacidad/</loc></url>
@@ -133,5 +140,6 @@
   <url><loc>https://cotufapps.github.io/piano/</loc></url>
   <url><loc>https://cotufapps.github.io/pico-de-oro/</loc></url>
   <url><loc>https://cotufapps.github.io/reproductor/</loc></url>
+  <url><loc>https://cotufapps.github.io/stop-motion/</loc></url>
   <url><loc>https://cotufapps.github.io/teleprompter/</loc></url>
 </urlset>
