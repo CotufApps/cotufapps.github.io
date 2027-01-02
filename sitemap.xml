@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://cotufapps.github.io/</loc></url>
+  <url><loc>https://cotufapps.github.io/calcar-dibujos/</loc></url>
   <url><loc>https://cotufapps.github.io/camara-fecha/</loc></url>
   <url><loc>https://cotufapps.github.io/compresor/</loc></url>
   <url><loc>https://cotufapps.github.io/curriculum/</loc></url>
   <url><loc>https://cotufapps.github.io/en/</loc></url>
+  <url><loc>https://cotufapps.github.io/en/calcar-dibujos/</loc></url>
   <url><loc>https://cotufapps.github.io/en/camara-fecha/</loc></url>
   <url><loc>https://cotufapps.github.io/en/compresor/</loc></url>
   <url><loc>https://cotufapps.github.io/en/curriculum/</loc></url>
@@ -15,6 +17,9 @@
   <url><loc>https://cotufapps.github.io/en/grabadora/</loc></url>
   <url><loc>https://cotufapps.github.io/en/herramientas-pdf/</loc></url>
   <url><loc>https://cotufapps.github.io/en/lector/</loc></url>
+  <url><loc>https://cotufapps.github.io/en/legal/calcar-dibujos/privacy/</loc></url>
+  <url><loc>https://cotufapps.github.io/en/legal/calcar-dibujos/terms/</loc></url>
+  <url><loc>https://cotufapps.github.io/en/legal/calcar-dibujos/terms/v1/</loc></url>
   <url><loc>https://cotufapps.github.io/en/legal/camara-fecha/privacy/</loc></url>
   <url><loc>https://cotufapps.github.io/en/legal/camara-fecha/terms/</loc></url>
   <url><loc>https://cotufapps.github.io/en/legal/camara-fecha/terms/v1/</loc></url>
@@ -82,6 +87,9 @@
   <url><loc>https://cotufapps.github.io/grabadora/</loc></url>
   <url><loc>https://cotufapps.github.io/herramientas-pdf/</loc></url>
   <url><loc>https://cotufapps.github.io/lector/</loc></url>
+  <url><loc>https://cotufapps.github.io/legal/calcar-dibujos/condiciones/</loc></url>
+  <url><loc>https://cotufapps.github.io/legal/calcar-dibujos/condiciones/v1/</loc></url>
+  <url><loc>https://cotufapps.github.io/legal/calcar-dibujos/privacidad/</loc></url>
   <url><loc>https://cotufapps.github.io/legal/camara-fecha/condiciones/</loc></url>
   <url><loc>https://cotufapps.github.io/legal/camara-fecha/condiciones/v1/</loc></url>
   <url><loc>https://cotufapps.github.io/legal/camara-fecha/privacidad/</loc></url>
